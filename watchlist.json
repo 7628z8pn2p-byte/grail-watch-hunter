@@ -1,0 +1,26 @@
+{
+  "targets": [
+    {
+      "id": "tudor-black-bay",
+      "brand": "Tudor",
+      "model": "Black Bay",
+      "reference": "",
+      "target_price": 2500,
+      "max_price": 5000,
+      "min_year": 2016,
+      "condition": "good",
+      "box_papers": "box"
+    },
+    {
+      "id": "tag-heuer-any",
+      "brand": "TAG Heuer",
+      "model": "",
+      "reference": "",
+      "target_price": 2500,
+      "max_price": 5000,
+      "min_year": 2016,
+      "condition": "good",
+      "box_papers": "box"
+    }
+  ]
+}

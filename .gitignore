@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.env
+_site/
+data/profile.json
+.env
+daily.log

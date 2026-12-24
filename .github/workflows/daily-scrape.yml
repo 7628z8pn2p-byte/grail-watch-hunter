@@ -1,0 +1,73 @@
+name: Daily watch scrape
+
+on:
+  schedule:
+    - cron: "23 11 * * *"   # 11:23 UTC = 6:23am EST / 7:23am EDT
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["watchlist.json", "config.json", "scraper.py", "index.html", "app.js", "styles.css", "catalog.json", "icon.png"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: daily-scrape
+  cancel-in-progress: false
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+
+      - name: Scrape
+        id: scrape
+        continue-on-error: true   # still publish the last good data if every source fails
+        run: python scraper.py
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          ALERT_EMAIL_TO: ${{ secrets.ALERT_EMAIL_TO }}
+          EBAY_CLIENT_ID: ${{ secrets.EBAY_CLIENT_ID }}
+          EBAY_CLIENT_SECRET: ${{ secrets.EBAY_CLIENT_SECRET }}
+
+      - name: Commit deals.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add deals.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Daily listings update"
+          git pull --rebase
+          git push
+
+      - name: Assemble site
+        run: |
+          mkdir _site
+          cp index.html app.js styles.css catalog.json deals.json watchlist.json likes.json icon.png _site/
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v5
+
+      - name: Report scrape failure
+        if: steps.scrape.outcome == 'failure'
+        run: |
+          echo "::error::The scrape failed. See the Scrape step log."
+          exit 1

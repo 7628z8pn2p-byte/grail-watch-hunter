@@ -1,0 +1,35 @@
+{
+  "user_agent": "GrailWatchHunter/1.0 (personal, once-daily watch alert script)",
+  "max_notable": 150,
+  "sources": [
+    {
+      "name": "Analog:Shift",
+      "type": "shopify",
+      "url": "https://www.analogshift.com/collections/watches/products.json",
+      "currency": "USD",
+      "pages": 2
+    },
+    {
+      "name": "Craft + Tailored",
+      "type": "shopify",
+      "url": "https://www.craftandtailored.com/products.json",
+      "currency": "USD",
+      "pages": 2
+    },
+    {
+      "name": "Windup Watch Shop",
+      "type": "shopify",
+      "url": "https://windupwatchshop.com/products.json",
+      "currency": "USD",
+      "pages": 2
+    },
+    {
+      "name": "eBay",
+      "type": "ebay",
+      "enabled": true,
+      "marketplace": "EBAY_US",
+      "currency": "USD"
+    }
+  ],
+  "max_price": 5000
+}

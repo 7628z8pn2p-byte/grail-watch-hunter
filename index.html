@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https: data:; connect-src 'self' https://api.github.com; object-src 'none'; base-uri 'none'">
+<title>Grail Watch Hunter &amp; Style Analyzer</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="icon" href="icon.png">
+</head>
+<body>
+<header>
+  <div class="brand"><h1>Grail Watch</h1><p id="status">Loading…</p></div>
+  <nav aria-label="Sections">
+    <button data-tab="watchlist">Watchlist</button>
+    <button data-tab="deals">Deals</button>
+    <button data-tab="discover">Discover</button>
+    <button data-tab="dna">My Watch DNA</button>
+    <button data-tab="settings">Settings</button>
+  </nav>
+</header>
+<main>
+  <div id="hero">
+    <svg id="dial" viewBox="0 0 240 240" role="img"></svg>
+    <div>
+      <p id="hero-line"></p>
+      <p id="hero-sub"></p>
+      <form id="fund-form" class="row">
+        <label>Saved watch fund (USD)<input name="fund" type="number" min="0" step="1" required></label>
+        <button type="submit">Update fund</button>
+      </form>
+    </div>
+  </div>
+  <section id="watchlist">
+    <div id="targets" class="stack"></div>
+    <form id="target-form" class="panel grid-form">
+      <h2 id="form-title">Add a target watch</h2>
+      <input type="hidden" name="id">
+      <label>Brand<input name="brand" required></label>
+      <label>Model<input name="model"></label>
+      <label>Reference<input name="reference"></label>
+      <label>Target buy price (USD)<input name="target_price" type="number" min="1" step="1" required></label>
+      <label>Minimum condition<select name="condition"><option>any</option><option>fair</option><option>good</option><option>excellent</option><option>new</option></select></label>
+      <label>Box &amp; papers<select name="box_papers"><option>any</option><option>box</option><option>papers</option><option>full set</option></select></label>
+      <div class="row"><button type="submit">Save watch</button><button type="reset" class="ghost">Clear</button></div>
+    </form>
+  </section>
+
+  <section id="deals"><div id="deal-list" class="cards"></div></section>
+
+  <section id="discover">
+    <div class="row"><p id="discover-count"></p><button id="undo" class="ghost">Undo last choice</button></div>
+    <div id="discover-list" class="cards"></div>
+  </section>
+
+  <section id="dna">
+    <div id="profile" class="panel"></div>
+    <label class="check"><input type="checkbox" id="budget-only"> Only suggest watches my current fund covers</label>
+    <div id="recs" class="cards"></div>
+    <h2>Watches I liked</h2>
+    <div id="liked" class="cards"></div>
+  </section>
+
+  <section id="settings">
+    <form id="gh-form" class="panel grid-form">
+      <h2>Save watchlist to GitHub</h2>
+      <p>Needed only on GitHub Pages, so the daily scraper sees your changes. Use a fine-grained token limited to this one repository with <b>Contents: read and write</b>. It stays in this browser.</p>
+      <label>Owner<input name="owner" autocomplete="off"></label>
+      <label>Repository<input name="repo" autocomplete="off"></label>
+      <label>Token<input name="token" type="password" autocomplete="off"></label>
+      <div class="row"><button type="submit">Save settings</button><button type="button" id="gh-forget" class="ghost">Forget token</button></div>
+    </form>
+    <div class="panel row">
+      <button id="export">Export my data</button>
+      <label class="file">Import data<input type="file" id="import" accept="application/json"></label>
+    </div>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
