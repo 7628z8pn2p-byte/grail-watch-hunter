@@ -103,6 +103,8 @@ function renderTargets() {
       bar,
       el("div", { textContent: `${pct}% funded · ${left ? money(left) + " to go" : "Fully funded"}` }),
       el("p", { className: "meta", textContent: best ? `${hits.length} listing(s) found, lowest ${money(best.price)}` : "No current listings found" }),
+      ...hits.filter((m) => !m.stale && safeUrl(m.url)).sort((p, q) => p.price - q.price).slice(0, 5).map((m) =>
+        el("a", { href: m.url, target: "_blank", rel: "noopener noreferrer", textContent: `${money(m.price, m.currency)}: ${m.title}` })),
       el("div", { className: "row" },
         el("button", { className: "ghost", textContent: "Edit", onclick: () => editTarget(t) }),
         el("button", { className: "ghost", textContent: "Remove", onclick: () => {
@@ -126,15 +128,17 @@ function listingCard(x, actions) {
   const chips = [a.case_mm && `${a.case_mm}mm`, a.dial && `${a.dial} dial`, a.bracelet, a.complication, a.aesthetic].filter(Boolean);
   const warnings = [...new Set((x.matches || []).flatMap((m) => m.warnings))];
   const image = safeUrl(x.image) && el("img", { src: x.image, alt: x.title, loading: "lazy", referrerPolicy: "no-referrer" });
+  const url = safeUrl(x.url);
+  const link = (child, props = {}) => el("a", { href: url, target: "_blank", rel: "noopener noreferrer", ...props }, child);
   return el("article", { className: "card" },
-    image,
+    image && (url ? link(image) : image),
     x.deal_alert && el("span", { className: "badge", textContent: "DEAL ALERT" }),
-    el("h3", { textContent: x.title }),
+    el("h3", {}, url ? link(x.title, { className: "title-link" }) : x.title),
     el("div", { className: "price", textContent: money(x.price, x.currency) }),
     el("p", { className: "meta", textContent: [x.source, x.is_new && "new today", x.stale && "stale: source failed last run"].filter(Boolean).join(" · ") }),
     el("div", {}, chips.map((c) => el("span", { className: "chip", textContent: c }))),
     warnings.length ? el("p", { className: "meta", textContent: "Check: " + warnings.join("; ") }) : null,
-    safeUrl(x.url) && el("a", { href: x.url, target: "_blank", rel: "noopener noreferrer", textContent: "View listing" }),
+    url && link(`View on ${x.source}`, { className: "buy-link" }),
     actions);
 }
 
