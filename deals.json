@@ -1,16 +1,15 @@
 {
-  "generated_at": "2026-12-24T19:08:51+00:00",
+  "generated_at": "2026-12-24T20:01:09+00:00",
   "sources": [
     {
       "name": "Analog:Shift",
-      "ok": false,
-      "count": 0,
-      "note": "HTTP 429"
+      "ok": true,
+      "count": 500
     },
     {
       "name": "Craft + Tailored",
       "ok": true,
-      "count": 64
+      "count": 63
     },
     {
       "name": "Windup Watch Shop",
@@ -24,7 +23,121 @@
       "note": "not configured (optional)"
     }
   ],
-  "matches": [],
+  "matches": [
+    {
+      "id": "dd7b8c60dc949da0",
+      "source": "Analog:Shift",
+      "title": "TAG Heuer Aquaracer Professional 200",
+      "brand": "TAG Heuer",
+      "price": 2750.0,
+      "currency": "USD",
+      "url": "https://www.analogshift.com/products/tag-heuer-aquaracer-professional-200-as13045",
+      "image": "https://cdn.shopify.com/s/files/1/0809/1255/files/AS13045_40993656_TAG_HEUER_AQUARACER_200_DATE_WBP2110.BRS9398-5.jpg?v=1797281087",
+      "posted_at": "2026-12-17T11:58:17-05:00",
+      "available": true,
+      "condition": "unknown",
+      "box_papers": "unknown",
+      "box": "unknown",
+      "year": null,
+      "attributes": {
+        "case_mm": 40.0,
+        "dial": null,
+        "bracelet": "steel bracelet",
+        "complication": null,
+        "aesthetic": null
+      },
+      "first_seen": "2026-12-24T20:01:09+00:00",
+      "is_new": true,
+      "matches": [
+        {
+          "target_id": "tag-heuer-any",
+          "confidence": "high",
+          "warnings": [
+            "Condition not stated",
+            "Age not stated",
+            "Confirm box is included"
+          ],
+          "deal": false
+        }
+      ],
+      "deal_alert": false
+    },
+    {
+      "id": "84907ab9543b87c3",
+      "source": "Analog:Shift",
+      "title": "Tudor Black Bay 54",
+      "brand": "Tudor",
+      "price": 3950.0,
+      "currency": "USD",
+      "url": "https://www.analogshift.com/products/tudor-black-bay-54-as12919",
+      "image": "https://cdn.shopify.com/s/files/1/0809/1255/files/AS12919_40993585_TUDOR_BLACKBAY54BLUESTRAP_M79000B-0002-9.jpg?v=1793289331",
+      "posted_at": "2026-10-29T11:56:18-04:00",
+      "available": true,
+      "condition": "excellent",
+      "box_papers": "unknown",
+      "box": "unknown",
+      "year": null,
+      "attributes": {
+        "case_mm": 40.0,
+        "dial": "black",
+        "bracelet": "steel bracelet",
+        "complication": null,
+        "aesthetic": "dive"
+      },
+      "first_seen": "2026-12-24T20:01:09+00:00",
+      "is_new": true,
+      "matches": [
+        {
+          "target_id": "tudor-black-bay",
+          "confidence": "high",
+          "warnings": [
+            "Age not stated",
+            "Confirm box is included"
+          ],
+          "deal": false
+        }
+      ],
+      "deal_alert": false
+    },
+    {
+      "id": "0224fdb88569e661",
+      "source": "Analog:Shift",
+      "title": "Tudor Black Bay Pro 'Opaline Dial'",
+      "brand": "Tudor",
+      "price": 4950.0,
+      "currency": "USD",
+      "url": "https://www.analogshift.com/products/tudor-black-bay-pro-opaline-dial-as13029",
+      "image": "https://cdn.shopify.com/s/files/1/0809/1255/files/AS13029_40993651_TUDOR_BLK_BAY_PRO_WH_79470-5.jpg?v=1797281362",
+      "posted_at": "2026-12-18T12:20:56-05:00",
+      "available": true,
+      "condition": "unknown",
+      "box_papers": "unknown",
+      "box": "unknown",
+      "year": null,
+      "attributes": {
+        "case_mm": 39.0,
+        "dial": "black",
+        "bracelet": "steel bracelet",
+        "complication": null,
+        "aesthetic": "dive"
+      },
+      "first_seen": "2026-12-24T20:01:09+00:00",
+      "is_new": true,
+      "matches": [
+        {
+          "target_id": "tudor-black-bay",
+          "confidence": "high",
+          "warnings": [
+            "Condition not stated",
+            "Age not stated",
+            "Confirm box is included"
+          ],
+          "deal": false
+        }
+      ],
+      "deal_alert": false
+    }
+  ],
   "notable": [
     {
       "id": "7b6e8b92e723fe32",
@@ -49,7 +162,7 @@
         "aesthetic": "racing"
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "a12fa3f95c06e9f6",
@@ -74,6 +187,31 @@
         "aesthetic": null
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
+      "is_new": false
+    },
+    {
+      "id": "4505229b997a368a",
+      "source": "Analog:Shift",
+      "title": "Cartier Tank Must de Cartier",
+      "brand": "Cartier",
+      "price": 4750.0,
+      "currency": "USD",
+      "url": "https://www.analogshift.com/products/cartier-tank-must-de-cartier-as12962",
+      "image": "https://cdn.shopify.com/s/files/1/0809/1255/files/AS12962_40950651_CARTIER_VINTAGE_TANK_MUST_ART_DECO-06.jpg?v=1797369859",
+      "posted_at": "2026-12-20T13:30:40-05:00",
+      "available": true,
+      "condition": "excellent",
+      "box_papers": "unknown",
+      "box": "unknown",
+      "year": null,
+      "attributes": {
+        "case_mm": null,
+        "dial": null,
+        "bracelet": null,
+        "complication": null,
+        "aesthetic": "dress"
+      },
+      "first_seen": "2026-12-24T20:01:09+00:00",
       "is_new": true
     },
     {
@@ -99,7 +237,7 @@
         "aesthetic": null
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "b0613d0b132defba",
@@ -124,56 +262,31 @@
         "aesthetic": null
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "6f8e9e9445b7e071",
-      "source": "Craft + Tailored",
-      "title": "1960s Vulcain Cricket Alarm Waterproof Gold-Plate (Ref. S2315A) \"Gold Cap\"",
-      "brand": "Other",
-      "price": 1450.0,
+      "id": "bef45339e9d6c05c",
+      "source": "Analog:Shift",
+      "title": "Gruen 'Veri-Thin' Dress Watch",
+      "brand": "Gruen",
+      "price": 2850.0,
       "currency": "USD",
-      "url": "https://www.craftandtailored.com/products/1950s-vulcain-cricket-alarm-waterproof-ref-s2315a-gold-cap",
-      "image": "https://cdn.shopify.com/s/files/1/1104/9180/files/15122026_VULCAIN_001_38efb285-31ae-4117-8c43-27b46ed3d2f7.jpg?v=1798076690",
-      "posted_at": "2026-12-23T18:00:04-08:00",
-      "available": true,
-      "condition": "excellent",
-      "box_papers": "unknown",
-      "box": "unknown",
-      "year": 1960,
-      "attributes": {
-        "case_mm": null,
-        "dial": "silver",
-        "bracelet": "steel bracelet",
-        "complication": "alarm",
-        "aesthetic": null
-      },
-      "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
-    },
-    {
-      "id": "1f1e2ff1b55f65ec",
-      "source": "Windup Watch Shop",
-      "title": "Ercigoj Jacquard",
-      "brand": "Ercigoj",
-      "price": 2990.0,
-      "currency": "USD",
-      "url": "https://windupwatchshop.com/products/ercigoj-jacquard",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/Ercigoj_Jacquard_FR_Index01.jpg?v=1797450822",
-      "posted_at": "2026-12-18T13:50:39-05:00",
+      "url": "https://www.analogshift.com/products/gruen-veri-thin-dress-watch-as12565",
+      "image": "https://cdn.shopify.com/s/files/1/0809/1255/files/AS12565_40993422_GRUEN_14KTVERI-THIN_405-45R-6-2.jpg?v=1797369040",
+      "posted_at": "2026-12-20T05:07:51-05:00",
       "available": true,
       "condition": "unknown",
       "box_papers": "unknown",
       "box": "unknown",
       "year": null,
       "attributes": {
-        "case_mm": 40.0,
-        "dial": null,
-        "bracelet": "leather strap",
+        "case_mm": null,
+        "dial": "silver",
+        "bracelet": null,
         "complication": null,
-        "aesthetic": null
+        "aesthetic": "dress"
       },
-      "first_seen": "2026-12-24T19:08:51+00:00",
+      "first_seen": "2026-12-24T20:01:09+00:00",
       "is_new": true
     },
     {
@@ -199,31 +312,56 @@
         "aesthetic": "dive"
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "b0395b5c6298c99b",
+      "id": "1f1e2ff1b55f65ec",
       "source": "Windup Watch Shop",
-      "title": "Brew Metric Automatic 10th Anniversary",
-      "brand": "Brew Watch Co.",
-      "price": 525.0,
+      "title": "Ercigoj Jacquard",
+      "brand": "Ercigoj",
+      "price": 2990.0,
       "currency": "USD",
-      "url": "https://windupwatchshop.com/products/brew-metric-automatic-10th-anniversary",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/2026_12_Brew_10YR_index01_5ffae4c7-9740-4ed0-85ad-b2b5caf50dcf.jpg?v=1796773994",
-      "posted_at": "2026-12-10T12:22:55-05:00",
+      "url": "https://windupwatchshop.com/products/ercigoj-jacquard",
+      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/Ercigoj_Jacquard_FR_Index01.jpg?v=1797450822",
+      "posted_at": "2026-12-18T13:50:39-05:00",
       "available": true,
       "condition": "unknown",
       "box_papers": "unknown",
       "box": "unknown",
       "year": null,
       "attributes": {
-        "case_mm": 36.0,
+        "case_mm": 40.0,
         "dial": null,
-        "bracelet": "steel bracelet",
+        "bracelet": "leather strap",
         "complication": null,
         "aesthetic": null
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
+      "is_new": false
+    },
+    {
+      "id": "531818e5f3c55930",
+      "source": "Analog:Shift",
+      "title": "Ikepod Chronopod \"Alive 2018 009\" Chronograph",
+      "brand": "Ikepod",
+      "price": 1050.0,
+      "currency": "USD",
+      "url": "https://www.analogshift.com/products/ikepod-chronopod-alive-2018-009-chronograph-as12724",
+      "image": "https://cdn.shopify.com/s/files/1/0809/1255/files/AS12724_40993484_IKEPOD_C009-SI-LB--5.jpg?v=1789731089",
+      "posted_at": "2026-12-19T07:21:00-05:00",
+      "available": true,
+      "condition": "unknown",
+      "box_papers": "unknown",
+      "box": "unknown",
+      "year": 2018,
+      "attributes": {
+        "case_mm": 44.0,
+        "dial": "grey",
+        "bracelet": null,
+        "complication": "chronograph",
+        "aesthetic": "racing"
+      },
+      "first_seen": "2026-12-24T20:01:09+00:00",
       "is_new": true
     },
     {
@@ -249,31 +387,56 @@
         "aesthetic": "racing"
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "3aa0c6d8234e964e",
+      "id": "b0395b5c6298c99b",
       "source": "Windup Watch Shop",
-      "title": "Dennison x Worn & Wound Experimental Series ALD Dual Time",
-      "brand": "Dennison",
-      "price": 950.0,
+      "title": "Brew Metric Automatic 10th Anniversary",
+      "brand": "Brew Watch Co.",
+      "price": 525.0,
       "currency": "USD",
-      "url": "https://windupwatchshop.com/products/dennison-x-worn-wound-experimental-series-ald-dual-time",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/Density_Index01.jpg?v=1796248734",
-      "posted_at": "2026-12-10T09:56:30-05:00",
+      "url": "https://windupwatchshop.com/products/brew-metric-automatic-10th-anniversary",
+      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/2026_12_Brew_10YR_index01_5ffae4c7-9740-4ed0-85ad-b2b5caf50dcf.jpg?v=1796773994",
+      "posted_at": "2026-12-10T12:22:55-05:00",
       "available": true,
       "condition": "unknown",
       "box_papers": "unknown",
       "box": "unknown",
       "year": null,
       "attributes": {
-        "case_mm": 37.0,
-        "dial": "green",
-        "bracelet": "leather strap",
-        "complication": "gmt",
+        "case_mm": 36.0,
+        "dial": null,
+        "bracelet": "steel bracelet",
+        "complication": null,
         "aesthetic": null
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
+      "is_new": false
+    },
+    {
+      "id": "6f379d9843c131cb",
+      "source": "Analog:Shift",
+      "title": "Hermès Etrier",
+      "brand": "Hermès",
+      "price": 3950.0,
+      "currency": "USD",
+      "url": "https://www.analogshift.com/products/hermes-etrier-as12827",
+      "image": "https://cdn.shopify.com/s/files/1/0809/1255/files/AS12827_40993548_HERMES_ETRIERQUARTZ-6.jpg?v=1790104726",
+      "posted_at": "2026-12-19T07:18:34-05:00",
+      "available": true,
+      "condition": "unknown",
+      "box_papers": "unknown",
+      "box": "unknown",
+      "year": null,
+      "attributes": {
+        "case_mm": null,
+        "dial": null,
+        "bracelet": "leather strap",
+        "complication": null,
+        "aesthetic": null
+      },
+      "first_seen": "2026-12-24T20:01:09+00:00",
       "is_new": true
     },
     {
@@ -299,31 +462,56 @@
         "aesthetic": "racing"
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "7a7ff3363211bc16",
+      "id": "3aa0c6d8234e964e",
       "source": "Windup Watch Shop",
-      "title": "Formex AirField Automatic 40mm",
-      "brand": "Formex",
-      "price": 1060.0,
+      "title": "Dennison x Worn & Wound Experimental Series ALD Dual Time",
+      "brand": "Dennison",
+      "price": 950.0,
       "currency": "USD",
-      "url": "https://windupwatchshop.com/products/formex-airfield-automatic-40mm",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/2026_11_Formex_Airfield_black_Index01.jpg?v=1796083047",
-      "posted_at": "2026-12-03T09:54:22-05:00",
+      "url": "https://windupwatchshop.com/products/dennison-x-worn-wound-experimental-series-ald-dual-time",
+      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/Density_Index01.jpg?v=1796248734",
+      "posted_at": "2026-12-10T09:56:30-05:00",
       "available": true,
       "condition": "unknown",
       "box_papers": "unknown",
       "box": "unknown",
       "year": null,
       "attributes": {
-        "case_mm": 40.0,
-        "dial": null,
-        "bracelet": null,
-        "complication": null,
+        "case_mm": 37.0,
+        "dial": "green",
+        "bracelet": "leather strap",
+        "complication": "gmt",
         "aesthetic": null
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
+      "is_new": false
+    },
+    {
+      "id": "5f9cf74e3eefbafe",
+      "source": "Analog:Shift",
+      "title": "Tudor 1926",
+      "brand": "Tudor",
+      "price": 1950.0,
+      "currency": "USD",
+      "url": "https://www.analogshift.com/products/tudor-1926-as13043",
+      "image": "https://cdn.shopify.com/s/files/1/0809/1255/files/AS13043_40993654_TUDOR_1926_91550-5.jpg?v=1796331802",
+      "posted_at": "2026-12-18T12:05:16-05:00",
+      "available": true,
+      "condition": "unknown",
+      "box_papers": "unknown",
+      "box": "unknown",
+      "year": null,
+      "attributes": {
+        "case_mm": 28.0,
+        "dial": null,
+        "bracelet": "steel bracelet",
+        "complication": null,
+        "aesthetic": null
+      },
+      "first_seen": "2026-12-24T20:01:09+00:00",
       "is_new": true
     },
     {
@@ -349,31 +537,56 @@
         "aesthetic": "racing"
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "e370692110916030",
+      "id": "7a7ff3363211bc16",
       "source": "Windup Watch Shop",
-      "title": "F77 Mark II",
-      "brand": "Nivada Grenchen",
-      "price": 1660.0,
+      "title": "Formex AirField Automatic 40mm",
+      "brand": "Formex",
+      "price": 1060.0,
       "currency": "USD",
-      "url": "https://windupwatchshop.com/products/f77-mark-ii",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/Nivada-Grenchen_F77_MkII_Steel_index01_b95f7c9c-7186-4114-a33b-8aa6d80936e1.jpg?v=1745590642",
-      "posted_at": "2026-11-27T14:08:43-05:00",
+      "url": "https://windupwatchshop.com/products/formex-airfield-automatic-40mm",
+      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/2026_11_Formex_Airfield_black_Index01.jpg?v=1796083047",
+      "posted_at": "2026-12-03T09:54:22-05:00",
       "available": true,
       "condition": "unknown",
       "box_papers": "unknown",
       "box": "unknown",
-      "year": 1977,
+      "year": null,
       "attributes": {
-        "case_mm": 38.0,
-        "dial": "black",
-        "bracelet": "steel bracelet",
+        "case_mm": 40.0,
+        "dial": null,
+        "bracelet": null,
         "complication": null,
         "aesthetic": null
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
+      "is_new": false
+    },
+    {
+      "id": "67150911ff6c683d",
+      "source": "Analog:Shift",
+      "title": "Bulova Accutron 'International Harvester' Tractor Dial",
+      "brand": "Accutron",
+      "price": 850.0,
+      "currency": "USD",
+      "url": "https://www.analogshift.com/products/bulova-accutron-international-harvester-tractor-dial-as12930",
+      "image": "https://cdn.shopify.com/s/files/1/0809/1255/files/AS12930_40993593_ACCUTRON_218_TRACTOR_INTERNATIONAL_HARVESTER_N6-5.jpg?v=1797280940",
+      "posted_at": "2026-12-17T11:55:12-05:00",
+      "available": true,
+      "condition": "unknown",
+      "box_papers": "unknown",
+      "box": "unknown",
+      "year": 1976,
+      "attributes": {
+        "case_mm": 38.0,
+        "dial": null,
+        "bracelet": "steel bracelet",
+        "complication": null,
+        "aesthetic": null
+      },
+      "first_seen": "2026-12-24T20:01:09+00:00",
       "is_new": true
     },
     {
@@ -399,31 +612,56 @@
         "aesthetic": "racing"
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "3ce6f7c0584146cf",
+      "id": "e370692110916030",
       "source": "Windup Watch Shop",
-      "title": "Timex x Worn & Wound Field Watch w/a Twist V2",
-      "brand": "Timex",
-      "price": 299.0,
+      "title": "F77 Mark II",
+      "brand": "Nivada Grenchen",
+      "price": 1660.0,
       "currency": "USD",
-      "url": "https://windupwatchshop.com/products/timex-x-worn-wound-field-watch-w-a-twist-v2",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/2026_11_TIMEXxWW_LE-V4_STARBURST-INDEX01.jpg?v=1794866054",
-      "posted_at": "2026-11-24T09:58:11-05:00",
+      "url": "https://windupwatchshop.com/products/f77-mark-ii",
+      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/Nivada-Grenchen_F77_MkII_Steel_index01_b95f7c9c-7186-4114-a33b-8aa6d80936e1.jpg?v=1745590642",
+      "posted_at": "2026-11-27T14:08:43-05:00",
+      "available": true,
+      "condition": "unknown",
+      "box_papers": "unknown",
+      "box": "unknown",
+      "year": 1977,
+      "attributes": {
+        "case_mm": 38.0,
+        "dial": "black",
+        "bracelet": "steel bracelet",
+        "complication": null,
+        "aesthetic": null
+      },
+      "first_seen": "2026-12-24T19:08:51+00:00",
+      "is_new": false
+    },
+    {
+      "id": "76371a02fe3befcc",
+      "source": "Analog:Shift",
+      "title": "Eberhard Scafograph 300",
+      "brand": "Eberhard",
+      "price": 4850.0,
+      "currency": "USD",
+      "url": "https://www.analogshift.com/products/eberhard-scafograph-300-as12978",
+      "image": "https://cdn.shopify.com/s/files/1/0809/1255/files/AS12978_40993630_EBERHARD_SCAFOGRAF_26013-933-5.jpg?v=1796064029",
+      "posted_at": "2026-12-17T11:32:53-05:00",
       "available": true,
       "condition": "unknown",
       "box_papers": "unknown",
       "box": "unknown",
       "year": null,
       "attributes": {
-        "case_mm": 37.0,
-        "dial": null,
+        "case_mm": 42.0,
+        "dial": "black",
         "bracelet": null,
         "complication": null,
-        "aesthetic": "field"
+        "aesthetic": null
       },
-      "first_seen": "2026-12-24T19:08:51+00:00",
+      "first_seen": "2026-12-24T20:01:09+00:00",
       "is_new": true
     },
     {
@@ -449,31 +687,56 @@
         "aesthetic": "dive"
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "5b33c3ad28e4c828",
+      "id": "3ce6f7c0584146cf",
       "source": "Windup Watch Shop",
-      "title": "Arne Cali Noir",
-      "brand": "Elliot Brown",
-      "price": 450.0,
+      "title": "Timex x Worn & Wound Field Watch w/a Twist V2",
+      "brand": "Timex",
+      "price": 299.0,
       "currency": "USD",
-      "url": "https://windupwatchshop.com/products/arne-cali-noir",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/EB_Arne-Noir_index01.jpg?v=1795209253",
-      "posted_at": "2026-11-23T16:00:10-05:00",
+      "url": "https://windupwatchshop.com/products/timex-x-worn-wound-field-watch-w-a-twist-v2",
+      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/2026_11_TIMEXxWW_LE-V4_STARBURST-INDEX01.jpg?v=1794866054",
+      "posted_at": "2026-11-24T09:58:11-05:00",
       "available": true,
       "condition": "unknown",
       "box_papers": "unknown",
       "box": "unknown",
       "year": null,
       "attributes": {
-        "case_mm": 38.0,
-        "dial": "black",
+        "case_mm": 37.0,
+        "dial": null,
+        "bracelet": null,
+        "complication": null,
+        "aesthetic": "field"
+      },
+      "first_seen": "2026-12-24T19:08:51+00:00",
+      "is_new": false
+    },
+    {
+      "id": "bb98aea211ce87bc",
+      "source": "Analog:Shift",
+      "title": "Cartier 'Must de Cartier' Colisée",
+      "brand": "Cartier",
+      "price": 2850.0,
+      "currency": "USD",
+      "url": "https://www.analogshift.com/products/cartier-must-de-cartier-colisee-as12958",
+      "image": "https://cdn.shopify.com/s/files/1/0809/1255/files/AS12958_40950650_CARTIER_SMALLGOLDPLATED-6.jpg?v=1794861701",
+      "posted_at": "2026-12-17T11:26:34-05:00",
+      "available": true,
+      "condition": "unknown",
+      "box_papers": "unknown",
+      "box": "unknown",
+      "year": null,
+      "attributes": {
+        "case_mm": 24.0,
+        "dial": null,
         "bracelet": "leather strap",
         "complication": null,
         "aesthetic": null
       },
-      "first_seen": "2026-12-24T19:08:51+00:00",
+      "first_seen": "2026-12-24T20:01:09+00:00",
       "is_new": true
     },
     {
@@ -499,31 +762,56 @@
         "aesthetic": null
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "5f80150460415f8b",
+      "id": "5b33c3ad28e4c828",
       "source": "Windup Watch Shop",
-      "title": "Big Crown Pointer Date Doraemon Limited Edition",
-      "brand": "Oris",
-      "price": 2750.0,
+      "title": "Arne Cali Noir",
+      "brand": "Elliot Brown",
+      "price": 450.0,
       "currency": "USD",
-      "url": "https://windupwatchshop.com/products/big-crown-pointer-date-doraemon-limited-edition",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/2026_11_ORIS_BCPD_Doraemon_INDEX01.jpg?v=1794966854",
-      "posted_at": "2026-11-19T04:10:55-05:00",
+      "url": "https://windupwatchshop.com/products/arne-cali-noir",
+      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/EB_Arne-Noir_index01.jpg?v=1795209253",
+      "posted_at": "2026-11-23T16:00:10-05:00",
       "available": true,
       "condition": "unknown",
       "box_papers": "unknown",
       "box": "unknown",
       "year": null,
       "attributes": {
-        "case_mm": 40.0,
-        "dial": "blue",
-        "bracelet": "steel bracelet",
-        "complication": "date",
+        "case_mm": 38.0,
+        "dial": "black",
+        "bracelet": "leather strap",
+        "complication": null,
         "aesthetic": null
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
+      "is_new": false
+    },
+    {
+      "id": "114dee127c912b31",
+      "source": "Analog:Shift",
+      "title": "Baume & Mercier Baignoire",
+      "brand": "Baume & Mercier",
+      "price": 4950.0,
+      "currency": "USD",
+      "url": "https://www.analogshift.com/products/baume-and-mercier-baignoire-as12954",
+      "image": "https://cdn.shopify.com/s/files/1/0809/1255/files/AS12954_40993616_BAUME_MERCIER_VINTAGE_BAIGNOIRE_18K_LARGE__383643-6.jpg?v=1797367220",
+      "posted_at": "2026-12-17T10:53:27-05:00",
+      "available": true,
+      "condition": "unknown",
+      "box_papers": "unknown",
+      "box": "unknown",
+      "year": null,
+      "attributes": {
+        "case_mm": null,
+        "dial": null,
+        "bracelet": "leather strap",
+        "complication": null,
+        "aesthetic": null
+      },
+      "first_seen": "2026-12-24T20:01:09+00:00",
       "is_new": true
     },
     {
@@ -549,31 +837,56 @@
         "aesthetic": "dress"
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "167c28c1bfa24856",
+      "id": "5f80150460415f8b",
       "source": "Windup Watch Shop",
-      "title": "Arcange Automatic Sector Watch Collection",
-      "brand": "Arcange",
-      "price": 636.0,
+      "title": "Big Crown Pointer Date Doraemon Limited Edition",
+      "brand": "Oris",
+      "price": 2750.0,
       "currency": "USD",
-      "url": "https://windupwatchshop.com/products/arcange-automatic-sector-watch-collection",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/Arcange_AS01_INDEX01.jpg?v=1773101172",
-      "posted_at": "2026-11-18T14:07:06-05:00",
+      "url": "https://windupwatchshop.com/products/big-crown-pointer-date-doraemon-limited-edition",
+      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/2026_11_ORIS_BCPD_Doraemon_INDEX01.jpg?v=1794966854",
+      "posted_at": "2026-11-19T04:10:55-05:00",
       "available": true,
       "condition": "unknown",
       "box_papers": "unknown",
       "box": "unknown",
       "year": null,
       "attributes": {
-        "case_mm": 37.2,
-        "dial": "black",
-        "bracelet": null,
-        "complication": null,
+        "case_mm": 40.0,
+        "dial": "blue",
+        "bracelet": "steel bracelet",
+        "complication": "date",
         "aesthetic": null
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
+      "is_new": false
+    },
+    {
+      "id": "eef2bbfb7b295eb1",
+      "source": "Analog:Shift",
+      "title": "BALL Trainmaster Eternity Ladies",
+      "brand": "Ball",
+      "price": 1950.0,
+      "currency": "USD",
+      "url": "https://www.analogshift.com/products/ball-trainmaster-eternity-ladies-asb031",
+      "image": "https://cdn.shopify.com/s/files/1/0809/1255/files/ASB031_NL2080D-S2J-IBE_02.jpg?v=1797463056",
+      "posted_at": "2026-12-16T22:20:45-05:00",
+      "available": true,
+      "condition": "unknown",
+      "box_papers": "unknown",
+      "box": "unknown",
+      "year": null,
+      "attributes": {
+        "case_mm": 31.0,
+        "dial": "blue",
+        "bracelet": "steel bracelet",
+        "complication": null,
+        "aesthetic": null
+      },
+      "first_seen": "2026-12-24T20:01:09+00:00",
       "is_new": true
     },
     {
@@ -599,31 +912,56 @@
         "aesthetic": "dive"
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "f68c9aa185e96dc2",
+      "id": "167c28c1bfa24856",
       "source": "Windup Watch Shop",
-      "title": "Xeric x Worn & Wound Sector Retrograde Night Vision",
-      "brand": "Worn & Wound",
-      "price": 299.0,
+      "title": "Arcange Automatic Sector Watch Collection",
+      "brand": "Arcange",
+      "price": 636.0,
       "currency": "USD",
-      "url": "https://windupwatchshop.com/products/xeric-x-worn-wound-sector-retrograde-night-vision",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/Xeric_LE_Green_Index_EDIT.jpg?v=1787183908",
-      "posted_at": "2026-11-18T13:07:03-05:00",
+      "url": "https://windupwatchshop.com/products/arcange-automatic-sector-watch-collection",
+      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/Arcange_AS01_INDEX01.jpg?v=1773101172",
+      "posted_at": "2026-11-18T14:07:06-05:00",
       "available": true,
-      "condition": "excellent",
+      "condition": "unknown",
       "box_papers": "unknown",
       "box": "unknown",
       "year": null,
       "attributes": {
-        "case_mm": 36.0,
-        "dial": null,
-        "bracelet": "rubber strap",
+        "case_mm": 37.2,
+        "dial": "black",
+        "bracelet": null,
         "complication": null,
         "aesthetic": null
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
+      "is_new": false
+    },
+    {
+      "id": "f0246d3d1d39c563",
+      "source": "Analog:Shift",
+      "title": "BALL Trainmaster Cannonball Chronograph",
+      "brand": "Ball",
+      "price": 2250.0,
+      "currency": "USD",
+      "url": "https://www.analogshift.com/products/ball-trainmaster-cannonball-chronograph-asb030",
+      "image": "https://cdn.shopify.com/s/files/1/0809/1255/files/ASB030_CM1052D-S7J-BE_02.jpg?v=1797463053",
+      "posted_at": "2026-12-16T22:19:01-05:00",
+      "available": true,
+      "condition": "unknown",
+      "box_papers": "unknown",
+      "box": "unknown",
+      "year": null,
+      "attributes": {
+        "case_mm": 43.0,
+        "dial": "blue",
+        "bracelet": "steel bracelet",
+        "complication": "chronograph",
+        "aesthetic": "racing"
+      },
+      "first_seen": "2026-12-24T20:01:09+00:00",
       "is_new": true
     },
     {
@@ -649,31 +987,56 @@
         "aesthetic": "dive"
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "71e2d1ea0cff28a7",
+      "id": "f68c9aa185e96dc2",
       "source": "Windup Watch Shop",
-      "title": "Timex Deepwater Arctic 200",
-      "brand": "Timex",
-      "price": 259.0,
+      "title": "Xeric x Worn & Wound Sector Retrograde Night Vision",
+      "brand": "Worn & Wound",
+      "price": 299.0,
       "currency": "USD",
-      "url": "https://windupwatchshop.com/products/timex-deepwater-arctic-200",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/Timex_Deepwater-Arctic_Blue_index01.jpg?v=1794950384",
-      "posted_at": "2026-11-17T18:05:46-05:00",
+      "url": "https://windupwatchshop.com/products/xeric-x-worn-wound-sector-retrograde-night-vision",
+      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/Xeric_LE_Green_Index_EDIT.jpg?v=1787183908",
+      "posted_at": "2026-11-18T13:07:03-05:00",
+      "available": true,
+      "condition": "excellent",
+      "box_papers": "unknown",
+      "box": "unknown",
+      "year": null,
+      "attributes": {
+        "case_mm": 36.0,
+        "dial": null,
+        "bracelet": "rubber strap",
+        "complication": null,
+        "aesthetic": null
+      },
+      "first_seen": "2026-12-24T19:08:51+00:00",
+      "is_new": false
+    },
+    {
+      "id": "f492b1e8004064e8",
+      "source": "Analog:Shift",
+      "title": "BALL Roadmaster Rescue Chronograph",
+      "brand": "Ball",
+      "price": 2750.0,
+      "currency": "USD",
+      "url": "https://www.analogshift.com/products/ball-roadmaster-rescue-chronograph-asb029",
+      "image": "https://cdn.shopify.com/s/files/1/0809/1255/files/ASB029_DC3030C-S-WHBK_02.jpg?v=1797463050",
+      "posted_at": "2026-12-16T22:17:06-05:00",
       "available": true,
       "condition": "unknown",
       "box_papers": "unknown",
       "box": "unknown",
       "year": null,
       "attributes": {
-        "case_mm": 40.5,
-        "dial": "blue",
+        "case_mm": 42.0,
+        "dial": "white",
         "bracelet": "steel bracelet",
-        "complication": null,
-        "aesthetic": null
+        "complication": "chronograph",
+        "aesthetic": "racing"
       },
-      "first_seen": "2026-12-24T19:08:51+00:00",
+      "first_seen": "2026-12-24T20:01:09+00:00",
       "is_new": true
     },
     {
@@ -699,31 +1062,56 @@
         "aesthetic": "dive"
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "b5c63fa3acbc6815",
+      "id": "71e2d1ea0cff28a7",
       "source": "Windup Watch Shop",
-      "title": "Essence 39 (2026)",
-      "brand": "Formex",
-      "price": 1980.0,
+      "title": "Timex Deepwater Arctic 200",
+      "brand": "Timex",
+      "price": 259.0,
       "currency": "USD",
-      "url": "https://windupwatchshop.com/products/essence-39-2026",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/0339-1-6681-101_Bronze_INDEX01.jpg?v=1794945315",
-      "posted_at": "2026-11-17T18:05:18-05:00",
+      "url": "https://windupwatchshop.com/products/timex-deepwater-arctic-200",
+      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/Timex_Deepwater-Arctic_Blue_index01.jpg?v=1794950384",
+      "posted_at": "2026-11-17T18:05:46-05:00",
       "available": true,
       "condition": "unknown",
       "box_papers": "unknown",
       "box": "unknown",
-      "year": 2026,
+      "year": null,
       "attributes": {
-        "case_mm": 39.0,
-        "dial": null,
+        "case_mm": 40.5,
+        "dial": "blue",
         "bracelet": "steel bracelet",
         "complication": null,
         "aesthetic": null
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
+      "is_new": false
+    },
+    {
+      "id": "7acbe2c7e39db75b",
+      "source": "Analog:Shift",
+      "title": "BALL Roadmaster Rescue Chronograph",
+      "brand": "Ball",
+      "price": 2750.0,
+      "currency": "USD",
+      "url": "https://www.analogshift.com/products/ball-roadmaster-rescue-chronograph-asb028",
+      "image": "https://cdn.shopify.com/s/files/1/0809/1255/files/ASB028_DC3030C-S-BKWH_02.jpg?v=1797463047",
+      "posted_at": "2026-12-16T22:15:13-05:00",
+      "available": true,
+      "condition": "unknown",
+      "box_papers": "unknown",
+      "box": "unknown",
+      "year": null,
+      "attributes": {
+        "case_mm": 42.0,
+        "dial": "black",
+        "bracelet": "steel bracelet",
+        "complication": "chronograph",
+        "aesthetic": "racing"
+      },
+      "first_seen": "2026-12-24T20:01:09+00:00",
       "is_new": true
     },
     {
@@ -749,31 +1137,56 @@
         "aesthetic": "dress"
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "ce2ea9281b4b68a7",
+      "id": "b5c63fa3acbc6815",
       "source": "Windup Watch Shop",
-      "title": "Diver 300M Automatic Commando",
-      "brand": "HGP",
-      "price": 690.0,
+      "title": "Essence 39 (2026)",
+      "brand": "Formex",
+      "price": 1980.0,
       "currency": "USD",
-      "url": "https://windupwatchshop.com/products/diver-300m-automatic-commando",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/26-d3ac-004-14-3lk-stl_index01.jpg?v=1794614053",
-      "posted_at": "2026-11-13T17:51:34-05:00",
+      "url": "https://windupwatchshop.com/products/essence-39-2026",
+      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/0339-1-6681-101_Bronze_INDEX01.jpg?v=1794945315",
+      "posted_at": "2026-11-17T18:05:18-05:00",
+      "available": true,
+      "condition": "unknown",
+      "box_papers": "unknown",
+      "box": "unknown",
+      "year": 2026,
+      "attributes": {
+        "case_mm": 39.0,
+        "dial": null,
+        "bracelet": "steel bracelet",
+        "complication": null,
+        "aesthetic": null
+      },
+      "first_seen": "2026-12-24T19:08:51+00:00",
+      "is_new": false
+    },
+    {
+      "id": "16b3748ca7d79711",
+      "source": "Analog:Shift",
+      "title": "BALL Roadmaster Rescue Chronograph",
+      "brand": "Ball",
+      "price": 2750.0,
+      "currency": "USD",
+      "url": "https://www.analogshift.com/products/ball-roadmaster-rescue-chronograph-asb027",
+      "image": "https://cdn.shopify.com/s/files/1/0809/1255/files/ASB027_DC3030C-S-BK_02.jpg?v=1797463044",
+      "posted_at": "2026-12-16T22:13:11-05:00",
       "available": true,
       "condition": "unknown",
       "box_papers": "unknown",
       "box": "unknown",
       "year": null,
       "attributes": {
-        "case_mm": 41.5,
-        "dial": null,
-        "bracelet": "rubber strap",
-        "complication": null,
-        "aesthetic": "dive"
+        "case_mm": 42.0,
+        "dial": "black",
+        "bracelet": "steel bracelet",
+        "complication": "chronograph",
+        "aesthetic": "racing"
       },
-      "first_seen": "2026-12-24T19:08:51+00:00",
+      "first_seen": "2026-12-24T20:01:09+00:00",
       "is_new": true
     },
     {
@@ -799,31 +1212,56 @@
         "aesthetic": "classic"
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "e33d4d5776d4c20c",
+      "id": "ce2ea9281b4b68a7",
       "source": "Windup Watch Shop",
-      "title": "General Purpose Mechanical",
-      "brand": "Marathon",
-      "price": 472.5,
+      "title": "Diver 300M Automatic Commando",
+      "brand": "HGP",
+      "price": 690.0,
       "currency": "USD",
-      "url": "https://windupwatchshop.com/products/general-purpose-mechanical",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/products/MARATHON_GPM_BLACK_LEAD.jpg?v=1688664594",
-      "posted_at": "2026-11-13T16:15:19-05:00",
+      "url": "https://windupwatchshop.com/products/diver-300m-automatic-commando",
+      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/26-d3ac-004-14-3lk-stl_index01.jpg?v=1794614053",
+      "posted_at": "2026-11-13T17:51:34-05:00",
       "available": true,
       "condition": "unknown",
       "box_papers": "unknown",
       "box": "unknown",
       "year": null,
       "attributes": {
-        "case_mm": 34.0,
-        "dial": "black",
-        "bracelet": null,
+        "case_mm": 41.5,
+        "dial": null,
+        "bracelet": "rubber strap",
         "complication": null,
-        "aesthetic": null
+        "aesthetic": "dive"
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
+      "is_new": false
+    },
+    {
+      "id": "831ed4cc417ec3c9",
+      "source": "Analog:Shift",
+      "title": "BALL Roadmaster Rescue Chronograph",
+      "brand": "Ball",
+      "price": 2750.0,
+      "currency": "USD",
+      "url": "https://www.analogshift.com/products/ball-roadmaster-rescue-chronograph-asb026",
+      "image": "https://cdn.shopify.com/s/files/1/0809/1255/files/ASB026_DC3030C-S-BE_02.jpg?v=1797463041",
+      "posted_at": "2026-12-16T22:11:01-05:00",
+      "available": true,
+      "condition": "unknown",
+      "box_papers": "unknown",
+      "box": "unknown",
+      "year": null,
+      "attributes": {
+        "case_mm": 42.0,
+        "dial": "blue",
+        "bracelet": "steel bracelet",
+        "complication": "chronograph",
+        "aesthetic": "racing"
+      },
+      "first_seen": "2026-12-24T20:01:09+00:00",
       "is_new": true
     },
     {
@@ -849,31 +1287,56 @@
         "aesthetic": null
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "cdbb9c3ee047bced",
+      "id": "e33d4d5776d4c20c",
       "source": "Windup Watch Shop",
-      "title": "Buci Paris Chapter 1 Brick Automatic",
-      "brand": "Buci Paris",
-      "price": 1305.0,
+      "title": "General Purpose Mechanical",
+      "brand": "Marathon",
+      "price": 472.5,
       "currency": "USD",
-      "url": "https://windupwatchshop.com/products/buci-paris-brick-automatic-timepiece",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/Buci_Paris_Brick-Black_index01.jpg?v=1794434115",
-      "posted_at": "2026-11-12T18:05:55-05:00",
+      "url": "https://windupwatchshop.com/products/general-purpose-mechanical",
+      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/products/MARATHON_GPM_BLACK_LEAD.jpg?v=1688664594",
+      "posted_at": "2026-11-13T16:15:19-05:00",
       "available": true,
       "condition": "unknown",
       "box_papers": "unknown",
       "box": "unknown",
       "year": null,
       "attributes": {
-        "case_mm": 38.0,
-        "dial": "red",
-        "bracelet": "leather strap",
+        "case_mm": 34.0,
+        "dial": "black",
+        "bracelet": null,
         "complication": null,
         "aesthetic": null
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
+      "is_new": false
+    },
+    {
+      "id": "bcb959d278710304",
+      "source": "Analog:Shift",
+      "title": "BALL Roadmaster Rescue Chronograph",
+      "brand": "Ball",
+      "price": 2750.0,
+      "currency": "USD",
+      "url": "https://www.analogshift.com/products/ball-roadmaster-rescue-chronograph-asb025",
+      "image": "https://cdn.shopify.com/s/files/1/0809/1255/files/ASB025_DC3030C-S2-WH_02.jpg?v=1797462931",
+      "posted_at": "2026-12-16T22:09:08-05:00",
+      "available": true,
+      "condition": "unknown",
+      "box_papers": "unknown",
+      "box": "unknown",
+      "year": null,
+      "attributes": {
+        "case_mm": 42.0,
+        "dial": "white",
+        "bracelet": "steel bracelet",
+        "complication": "chronograph",
+        "aesthetic": "racing"
+      },
+      "first_seen": "2026-12-24T20:01:09+00:00",
       "is_new": true
     },
     {
@@ -899,31 +1362,56 @@
         "aesthetic": "dive"
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "7953c31f4c3c81a0",
+      "id": "cdbb9c3ee047bced",
       "source": "Windup Watch Shop",
-      "title": "Bulova A-11 Jimmy",
-      "brand": "Bulova",
-      "price": 636.0,
+      "title": "Buci Paris Chapter 1 Brick Automatic",
+      "brand": "Buci Paris",
+      "price": 1305.0,
       "currency": "USD",
-      "url": "https://windupwatchshop.com/products/bulova-a-11-jimmy",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/Bulova_A-11-Jimmy_index01.jpg?v=1793807656",
-      "posted_at": "2026-11-04T17:58:10-05:00",
+      "url": "https://windupwatchshop.com/products/buci-paris-brick-automatic-timepiece",
+      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/Buci_Paris_Brick-Black_index01.jpg?v=1794434115",
+      "posted_at": "2026-11-12T18:05:55-05:00",
       "available": true,
       "condition": "unknown",
       "box_papers": "unknown",
       "box": "unknown",
       "year": null,
       "attributes": {
-        "case_mm": 37.0,
-        "dial": "black",
-        "bracelet": null,
+        "case_mm": 38.0,
+        "dial": "red",
+        "bracelet": "leather strap",
         "complication": null,
         "aesthetic": null
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
+      "is_new": false
+    },
+    {
+      "id": "6102ffd3c40088ee",
+      "source": "Analog:Shift",
+      "title": "BALL Roadmaster Rescue Chronograph",
+      "brand": "Ball",
+      "price": 2750.0,
+      "currency": "USD",
+      "url": "https://www.analogshift.com/products/ball-roadmaster-rescue-chronograph-asb023",
+      "image": "https://cdn.shopify.com/s/files/1/0809/1255/files/ASB024_DC3030C-S1-BE_02.jpg?v=1797462928",
+      "posted_at": "2026-12-16T22:07:14-05:00",
+      "available": true,
+      "condition": "unknown",
+      "box_papers": "unknown",
+      "box": "unknown",
+      "year": null,
+      "attributes": {
+        "case_mm": 42.0,
+        "dial": "blue",
+        "bracelet": "steel bracelet",
+        "complication": "chronograph",
+        "aesthetic": "racing"
+      },
+      "first_seen": "2026-12-24T20:01:09+00:00",
       "is_new": true
     },
     {
@@ -949,31 +1437,56 @@
         "aesthetic": "dive"
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "7c050d281dc1f2be",
+      "id": "7953c31f4c3c81a0",
       "source": "Windup Watch Shop",
-      "title": "AVI-8 Flyboy Wingman Worldtimer GMT Automatic Tropical Grey Watch",
-      "brand": "AVI-8",
-      "price": 365.0,
+      "title": "Bulova A-11 Jimmy",
+      "brand": "Bulova",
+      "price": 636.0,
       "currency": "USD",
-      "url": "https://windupwatchshop.com/products/flyboy-wingman-worldtimer-gmt-automatic-tropical-grey",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/AV-4120-04_index01-v1776366164082.jpg?v=1787327911",
-      "posted_at": "2026-11-04T10:47:55-05:00",
+      "url": "https://windupwatchshop.com/products/bulova-a-11-jimmy",
+      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/Bulova_A-11-Jimmy_index01.jpg?v=1793807656",
+      "posted_at": "2026-11-04T17:58:10-05:00",
       "available": true,
       "condition": "unknown",
       "box_papers": "unknown",
       "box": "unknown",
       "year": null,
       "attributes": {
-        "case_mm": 41.0,
-        "dial": "grey",
-        "bracelet": "leather strap",
-        "complication": "gmt",
+        "case_mm": 37.0,
+        "dial": "black",
+        "bracelet": null,
+        "complication": null,
         "aesthetic": null
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
+      "is_new": false
+    },
+    {
+      "id": "460ee8146edbf84d",
+      "source": "Analog:Shift",
+      "title": "BALL Roadmaster Marine GMT",
+      "brand": "Ball",
+      "price": 2250.0,
+      "currency": "USD",
+      "url": "https://www.analogshift.com/products/ball-roadmaster-marine-gmt-asb019",
+      "image": "https://cdn.shopify.com/s/files/1/0809/1255/files/ASB019_DG3000A-S1CJ-BK_02.jpg?v=1797462813",
+      "posted_at": "2026-12-16T22:04:02-05:00",
+      "available": true,
+      "condition": "unknown",
+      "box_papers": "unknown",
+      "box": "unknown",
+      "year": null,
+      "attributes": {
+        "case_mm": 40.0,
+        "dial": "blue",
+        "bracelet": "steel bracelet",
+        "complication": "gmt",
+        "aesthetic": null
+      },
+      "first_seen": "2026-12-24T20:01:09+00:00",
       "is_new": true
     },
     {
@@ -999,18 +1512,18 @@
         "aesthetic": "dive"
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "7c27eab2f14f0977",
+      "id": "7c050d281dc1f2be",
       "source": "Windup Watch Shop",
-      "title": "AVI-8 Flyboy Wingman Worldtimer GMT Automatic Jungle Green Watch",
+      "title": "AVI-8 Flyboy Wingman Worldtimer GMT Automatic Tropical Grey Watch",
       "brand": "AVI-8",
       "price": 365.0,
       "currency": "USD",
-      "url": "https://windupwatchshop.com/products/flyboy-wingman-worldtimer-gmt-automatic-jungle-green",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/AV-4120-05_index01-v1776364891360.jpg?v=1778189178",
-      "posted_at": "2026-11-04T10:47:35-05:00",
+      "url": "https://windupwatchshop.com/products/flyboy-wingman-worldtimer-gmt-automatic-tropical-grey",
+      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/AV-4120-04_index01-v1776366164082.jpg?v=1787327911",
+      "posted_at": "2026-11-04T10:47:55-05:00",
       "available": true,
       "condition": "unknown",
       "box_papers": "unknown",
@@ -1018,12 +1531,37 @@
       "year": null,
       "attributes": {
         "case_mm": 41.0,
-        "dial": null,
+        "dial": "grey",
         "bracelet": "leather strap",
         "complication": "gmt",
         "aesthetic": null
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
+      "is_new": false
+    },
+    {
+      "id": "27cfed89d5c33a83",
+      "source": "Analog:Shift",
+      "title": "BALL Roadmaster Marine GMT",
+      "brand": "Ball",
+      "price": 2250.0,
+      "currency": "USD",
+      "url": "https://www.analogshift.com/products/ball-roadmaster-marine-gmt-asb023",
+      "image": "https://cdn.shopify.com/s/files/1/0809/1255/files/ASB023_DG3030B-S1CJ-BK_02.jpg?v=1797462924",
+      "posted_at": "2026-12-16T22:01:46-05:00",
+      "available": true,
+      "condition": "excellent",
+      "box_papers": "unknown",
+      "box": "unknown",
+      "year": null,
+      "attributes": {
+        "case_mm": 40.0,
+        "dial": "black",
+        "bracelet": "steel bracelet",
+        "complication": "gmt",
+        "aesthetic": null
+      },
+      "first_seen": "2026-12-24T20:01:09+00:00",
       "is_new": true
     },
     {
@@ -1049,31 +1587,56 @@
         "aesthetic": null
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "5c6d3de070d966d8",
+      "id": "7c27eab2f14f0977",
       "source": "Windup Watch Shop",
-      "title": "38mm Skindiver Automatic Dive Watch",
-      "brand": "Wolbrook",
-      "price": 620.0,
+      "title": "AVI-8 Flyboy Wingman Worldtimer GMT Automatic Jungle Green Watch",
+      "brand": "AVI-8",
+      "price": 365.0,
       "currency": "USD",
-      "url": "https://windupwatchshop.com/products/38mm-skindiver-automatic-dive-watch",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/25-SA38-001-RB1-GRN-STL-LE1_index01.jpg?v=1765483760",
-      "posted_at": "2026-10-30T17:10:22-04:00",
+      "url": "https://windupwatchshop.com/products/flyboy-wingman-worldtimer-gmt-automatic-jungle-green",
+      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/AV-4120-05_index01-v1776364891360.jpg?v=1778189178",
+      "posted_at": "2026-11-04T10:47:35-05:00",
       "available": true,
-      "condition": "excellent",
+      "condition": "unknown",
       "box_papers": "unknown",
       "box": "unknown",
       "year": null,
       "attributes": {
-        "case_mm": 38.0,
-        "dial": "black",
-        "bracelet": null,
-        "complication": null,
-        "aesthetic": "dive"
+        "case_mm": 41.0,
+        "dial": null,
+        "bracelet": "leather strap",
+        "complication": "gmt",
+        "aesthetic": null
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
+      "is_new": false
+    },
+    {
+      "id": "d51ce496a24d52e3",
+      "source": "Analog:Shift",
+      "title": "Ball Roadmaster Marine GMT",
+      "brand": "Ball",
+      "price": 2250.0,
+      "currency": "USD",
+      "url": "https://www.analogshift.com/products/ball-roadmaster-marine-gmt-asb022",
+      "image": "https://cdn.shopify.com/s/files/1/0809/1255/files/ASB022_DG3000A-S5C-GR_02.jpg?v=1797462921",
+      "posted_at": "2026-12-16T22:00:10-05:00",
+      "available": true,
+      "condition": "unknown",
+      "box_papers": "unknown",
+      "box": "unknown",
+      "year": null,
+      "attributes": {
+        "case_mm": 40.0,
+        "dial": "green",
+        "bracelet": "steel bracelet",
+        "complication": "gmt",
+        "aesthetic": null
+      },
+      "first_seen": "2026-12-24T20:01:09+00:00",
       "is_new": true
     },
     {
@@ -1099,18 +1662,43 @@
         "aesthetic": null
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "c9c1e2337a76d340",
+      "id": "5c6d3de070d966d8",
       "source": "Windup Watch Shop",
-      "title": "Skindiver Automatic",
+      "title": "38mm Skindiver Automatic Dive Watch",
       "brand": "Wolbrook",
-      "price": 470.0,
+      "price": 620.0,
       "currency": "USD",
-      "url": "https://windupwatchshop.com/products/wolbrook-skindiver-automatic",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/22-SA-001-RB1-BLK_index01.jpg?v=1765483757",
-      "posted_at": "2026-10-30T17:07:17-04:00",
+      "url": "https://windupwatchshop.com/products/38mm-skindiver-automatic-dive-watch",
+      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/25-SA38-001-RB1-GRN-STL-LE1_index01.jpg?v=1765483760",
+      "posted_at": "2026-10-30T17:10:22-04:00",
+      "available": true,
+      "condition": "excellent",
+      "box_papers": "unknown",
+      "box": "unknown",
+      "year": null,
+      "attributes": {
+        "case_mm": 38.0,
+        "dial": "black",
+        "bracelet": null,
+        "complication": null,
+        "aesthetic": "dive"
+      },
+      "first_seen": "2026-12-24T19:08:51+00:00",
+      "is_new": false
+    },
+    {
+      "id": "b51ae10d285579b0",
+      "source": "Analog:Shift",
+      "title": "BALL Roadmaster Marine GMT",
+      "brand": "Ball",
+      "price": 2250.0,
+      "currency": "USD",
+      "url": "https://www.analogshift.com/products/ball-roadmaster-marine-gmt-asb020",
+      "image": "https://cdn.shopify.com/s/files/1/0809/1255/files/ASB020_DG3000A-S4C-BK_02.jpg?v=1797462915",
+      "posted_at": "2026-12-16T21:53:10-05:00",
       "available": true,
       "condition": "unknown",
       "box_papers": "unknown",
@@ -1119,11 +1707,11 @@
       "attributes": {
         "case_mm": 40.0,
         "dial": "black",
-        "bracelet": "beads of rice",
-        "complication": null,
+        "bracelet": "steel bracelet",
+        "complication": "gmt",
         "aesthetic": null
       },
-      "first_seen": "2026-12-24T19:08:51+00:00",
+      "first_seen": "2026-12-24T20:01:09+00:00",
       "is_new": true
     },
     {
@@ -1149,18 +1737,18 @@
         "aesthetic": null
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "233e14ab23a2b327",
+      "id": "c9c1e2337a76d340",
       "source": "Windup Watch Shop",
-      "title": "Skindiver WT Professional – X-15 Edition",
+      "title": "Skindiver Automatic",
       "brand": "Wolbrook",
-      "price": 510.0,
+      "price": 470.0,
       "currency": "USD",
-      "url": "https://windupwatchshop.com/products/skindiver-wt-automatic-copy",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/23-SWP-001-NYB-BLK_index01.jpg?v=1765489157",
-      "posted_at": "2026-10-30T17:04:37-04:00",
+      "url": "https://windupwatchshop.com/products/wolbrook-skindiver-automatic",
+      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/22-SA-001-RB1-BLK_index01.jpg?v=1765483757",
+      "posted_at": "2026-10-30T17:07:17-04:00",
       "available": true,
       "condition": "unknown",
       "box_papers": "unknown",
@@ -1168,12 +1756,37 @@
       "year": null,
       "attributes": {
         "case_mm": 40.0,
-        "dial": null,
-        "bracelet": null,
+        "dial": "black",
+        "bracelet": "beads of rice",
         "complication": null,
         "aesthetic": null
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
+      "is_new": false
+    },
+    {
+      "id": "510d65949d90fb01",
+      "source": "Analog:Shift",
+      "title": "BALL Roadmaster Marine GMT",
+      "brand": "Ball",
+      "price": 2250.0,
+      "currency": "USD",
+      "url": "https://www.analogshift.com/products/ball-roadmaster-marine-gmt-asb021",
+      "image": "https://cdn.shopify.com/s/files/1/0809/1255/files/ASB021_DG3000A-S5C-BK_02.jpg?v=1797462918",
+      "posted_at": "2026-12-16T21:51:14-05:00",
+      "available": true,
+      "condition": "unknown",
+      "box_papers": "unknown",
+      "box": "unknown",
+      "year": null,
+      "attributes": {
+        "case_mm": 40.0,
+        "dial": "black",
+        "bracelet": "steel bracelet",
+        "complication": "gmt",
+        "aesthetic": null
+      },
+      "first_seen": "2026-12-24T20:01:09+00:00",
       "is_new": true
     },
     {
@@ -1199,31 +1812,56 @@
         "aesthetic": "field"
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "d45744ea9e518315",
+      "id": "233e14ab23a2b327",
       "source": "Windup Watch Shop",
-      "title": "Purist Type 1 (37mm - Baton Indexes)",
-      "brand": "DUG",
-      "price": 1499.0,
+      "title": "Skindiver WT Professional – X-15 Edition",
+      "brand": "Wolbrook",
+      "price": 510.0,
       "currency": "USD",
-      "url": "https://windupwatchshop.com/products/purist-type-1-37mm",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/Q1NB-ES.jpg?v=1788379050",
-      "posted_at": "2026-10-29T15:01:34-04:00",
+      "url": "https://windupwatchshop.com/products/skindiver-wt-automatic-copy",
+      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/23-SWP-001-NYB-BLK_index01.jpg?v=1765489157",
+      "posted_at": "2026-10-30T17:04:37-04:00",
       "available": true,
       "condition": "unknown",
       "box_papers": "unknown",
       "box": "unknown",
       "year": null,
       "attributes": {
-        "case_mm": 37.0,
+        "case_mm": 40.0,
         "dial": null,
-        "bracelet": "steel bracelet",
+        "bracelet": null,
         "complication": null,
         "aesthetic": null
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
+      "is_new": false
+    },
+    {
+      "id": "0df524d08fd4bf22",
+      "source": "Analog:Shift",
+      "title": "BALL Roadmaster Marine GMT",
+      "brand": "Ball",
+      "price": 2250.0,
+      "currency": "USD",
+      "url": "https://www.analogshift.com/products/ball-roadmaster-marine-gmt-asb018",
+      "image": "https://cdn.shopify.com/s/files/1/0809/1255/files/ASB018_DG3000A-S1CJ-BE_02.jpg?v=1797462810",
+      "posted_at": "2026-12-16T21:49:34-05:00",
+      "available": true,
+      "condition": "unknown",
+      "box_papers": "unknown",
+      "box": "unknown",
+      "year": null,
+      "attributes": {
+        "case_mm": 40.0,
+        "dial": "blue",
+        "bracelet": "steel bracelet",
+        "complication": "gmt",
+        "aesthetic": null
+      },
+      "first_seen": "2026-12-24T20:01:09+00:00",
       "is_new": true
     },
     {
@@ -1249,18 +1887,18 @@
         "aesthetic": null
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "56777af3d6820def",
+      "id": "d45744ea9e518315",
       "source": "Windup Watch Shop",
-      "title": "Purist Type 2 (37mm - Numerals)",
+      "title": "Purist Type 1 (37mm - Baton Indexes)",
       "brand": "DUG",
-      "price": 1599.0,
+      "price": 1499.0,
       "currency": "USD",
-      "url": "https://windupwatchshop.com/products/purist-type-2-37mm-numerals",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/Q2NB-ES.jpg?v=1788384078",
-      "posted_at": "2026-10-29T14:40:54-04:00",
+      "url": "https://windupwatchshop.com/products/purist-type-1-37mm",
+      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/Q1NB-ES.jpg?v=1788379050",
+      "posted_at": "2026-10-29T15:01:34-04:00",
       "available": true,
       "condition": "unknown",
       "box_papers": "unknown",
@@ -1274,6 +1912,31 @@
         "aesthetic": null
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
+      "is_new": false
+    },
+    {
+      "id": "a3e966d2b072b928",
+      "source": "Analog:Shift",
+      "title": "BALL Roadmaster M Archangel II",
+      "brand": "Ball",
+      "price": 2250.0,
+      "currency": "USD",
+      "url": "https://www.analogshift.com/products/ball-roadmaster-m-archangel-ii-asb017",
+      "image": "https://cdn.shopify.com/s/files/1/0809/1255/files/ASB017_DM3150B-S15CJ-BK_02.jpg?v=1797462807",
+      "posted_at": "2026-12-16T21:47:07-05:00",
+      "available": true,
+      "condition": "unknown",
+      "box_papers": "unknown",
+      "box": "unknown",
+      "year": null,
+      "attributes": {
+        "case_mm": 40.0,
+        "dial": "black",
+        "bracelet": "steel bracelet",
+        "complication": null,
+        "aesthetic": null
+      },
+      "first_seen": "2026-12-24T20:01:09+00:00",
       "is_new": true
     },
     {
@@ -1299,31 +1962,56 @@
         "aesthetic": null
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "5abc506ac4cad75b",
+      "id": "56777af3d6820def",
       "source": "Windup Watch Shop",
-      "title": "Spinnaker Fleuss Automatic Seconde/Seconde/ 2026 Edition (Now Shipping)",
-      "brand": "Spinnaker",
-      "price": 600.0,
+      "title": "Purist Type 2 (37mm - Numerals)",
+      "brand": "DUG",
+      "price": 1599.0,
       "currency": "USD",
-      "url": "https://windupwatchshop.com/products/fleuss-automatic-seconde-seconde-2026-edition-batch",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/SP-5195-11B-index01.jpg?v=1792619712",
-      "posted_at": "2026-10-21T17:39:50-04:00",
+      "url": "https://windupwatchshop.com/products/purist-type-2-37mm-numerals",
+      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/Q2NB-ES.jpg?v=1788384078",
+      "posted_at": "2026-10-29T14:40:54-04:00",
       "available": true,
       "condition": "unknown",
       "box_papers": "unknown",
-      "box": "yes",
-      "year": 2026,
+      "box": "unknown",
+      "year": null,
       "attributes": {
-        "case_mm": 40.0,
-        "dial": "white",
+        "case_mm": 37.0,
+        "dial": null,
         "bracelet": "steel bracelet",
         "complication": null,
         "aesthetic": null
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
+      "is_new": false
+    },
+    {
+      "id": "8ad3b9801e41c630",
+      "source": "Analog:Shift",
+      "title": "BALL Engineer Master II Diver Chronometer",
+      "brand": "Ball",
+      "price": 1750.0,
+      "currency": "USD",
+      "url": "https://www.analogshift.com/products/ball-engineer-master-ii-diver-chronometer-asb016",
+      "image": "https://cdn.shopify.com/s/files/1/0809/1255/files/ASB016_DM2280A-S1C-BK_02.jpg?v=1797462804",
+      "posted_at": "2026-12-16T21:45:05-05:00",
+      "available": true,
+      "condition": "unknown",
+      "box_papers": "unknown",
+      "box": "unknown",
+      "year": null,
+      "attributes": {
+        "case_mm": 42.0,
+        "dial": "black",
+        "bracelet": "steel bracelet",
+        "complication": null,
+        "aesthetic": "dive"
+      },
+      "first_seen": "2026-12-24T20:01:09+00:00",
       "is_new": true
     },
     {
@@ -1349,31 +2037,56 @@
         "aesthetic": null
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "835ca28943cc26e3",
+      "id": "5abc506ac4cad75b",
       "source": "Windup Watch Shop",
-      "title": "Brew Metric Taxi Cab",
-      "brand": "Brew Watch Co.",
-      "price": 495.0,
+      "title": "Spinnaker Fleuss Automatic Seconde/Seconde/ 2026 Edition (Now Shipping)",
+      "brand": "Spinnaker",
+      "price": 600.0,
       "currency": "USD",
-      "url": "https://windupwatchshop.com/products/brew-metric-taxi-cab",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/BREW_METRIC_TAXI_CAB_index01.jpg?v=1792000531",
-      "posted_at": "2026-10-20T09:54:34-04:00",
+      "url": "https://windupwatchshop.com/products/fleuss-automatic-seconde-seconde-2026-edition-batch",
+      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/SP-5195-11B-index01.jpg?v=1792619712",
+      "posted_at": "2026-10-21T17:39:50-04:00",
+      "available": true,
+      "condition": "unknown",
+      "box_papers": "unknown",
+      "box": "yes",
+      "year": 2026,
+      "attributes": {
+        "case_mm": 40.0,
+        "dial": "white",
+        "bracelet": "steel bracelet",
+        "complication": null,
+        "aesthetic": null
+      },
+      "first_seen": "2026-12-24T19:08:51+00:00",
+      "is_new": false
+    },
+    {
+      "id": "411d40db2950fb89",
+      "source": "Analog:Shift",
+      "title": "BALL Engineer M Skindiver III Beyond",
+      "brand": "Ball",
+      "price": 2750.0,
+      "currency": "USD",
+      "url": "https://www.analogshift.com/products/ball-engineer-m-skindiver-iii-beyond-asb015",
+      "image": "https://cdn.shopify.com/s/files/1/0809/1255/files/ASB015_DD3100A-S2C-BE_02.jpg?v=1797462801",
+      "posted_at": "2026-12-16T21:42:34-05:00",
       "available": true,
       "condition": "unknown",
       "box_papers": "unknown",
       "box": "unknown",
       "year": null,
       "attributes": {
-        "case_mm": 36.0,
-        "dial": null,
+        "case_mm": 41.5,
+        "dial": "blue",
         "bracelet": "steel bracelet",
         "complication": null,
         "aesthetic": null
       },
-      "first_seen": "2026-12-24T19:08:51+00:00",
+      "first_seen": "2026-12-24T20:01:09+00:00",
       "is_new": true
     },
     {
@@ -1399,6 +2112,56 @@
         "aesthetic": null
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
+      "is_new": false
+    },
+    {
+      "id": "835ca28943cc26e3",
+      "source": "Windup Watch Shop",
+      "title": "Brew Metric Taxi Cab",
+      "brand": "Brew Watch Co.",
+      "price": 495.0,
+      "currency": "USD",
+      "url": "https://windupwatchshop.com/products/brew-metric-taxi-cab",
+      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/BREW_METRIC_TAXI_CAB_index01.jpg?v=1792000531",
+      "posted_at": "2026-10-20T09:54:34-04:00",
+      "available": true,
+      "condition": "unknown",
+      "box_papers": "unknown",
+      "box": "unknown",
+      "year": null,
+      "attributes": {
+        "case_mm": 36.0,
+        "dial": null,
+        "bracelet": "steel bracelet",
+        "complication": null,
+        "aesthetic": null
+      },
+      "first_seen": "2026-12-24T19:08:51+00:00",
+      "is_new": false
+    },
+    {
+      "id": "aea0c99c1caac6ab",
+      "source": "Analog:Shift",
+      "title": "BALL Engineer M Skindiver III",
+      "brand": "Ball",
+      "price": 2750.0,
+      "currency": "USD",
+      "url": "https://www.analogshift.com/products/ball-engineer-m-skindiver-iii-asb014",
+      "image": "https://cdn.shopify.com/s/files/1/0809/1255/files/ASB014_DD3100A-S1C-BK_02.jpg?v=1797462797",
+      "posted_at": "2026-12-16T21:40:32-05:00",
+      "available": true,
+      "condition": "unknown",
+      "box_papers": "unknown",
+      "box": "unknown",
+      "year": null,
+      "attributes": {
+        "case_mm": 41.5,
+        "dial": "black",
+        "bracelet": "steel bracelet",
+        "complication": null,
+        "aesthetic": null
+      },
+      "first_seen": "2026-12-24T20:01:09+00:00",
       "is_new": true
     },
     {
@@ -1424,6 +2187,31 @@
         "aesthetic": null
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
+      "is_new": false
+    },
+    {
+      "id": "16152609661efc4c",
+      "source": "Analog:Shift",
+      "title": "BALL Engineer M Skindiver III",
+      "brand": "Ball",
+      "price": 2750.0,
+      "currency": "USD",
+      "url": "https://www.analogshift.com/products/ball-engineer-m-skindiver-iii-asb013",
+      "image": "https://cdn.shopify.com/s/files/1/0809/1255/files/ASB013_DD3100A-S1C-BE_02.jpg?v=1797462648",
+      "posted_at": "2026-12-16T21:38:14-05:00",
+      "available": true,
+      "condition": "unknown",
+      "box_papers": "unknown",
+      "box": "unknown",
+      "year": null,
+      "attributes": {
+        "case_mm": 41.5,
+        "dial": "blue",
+        "bracelet": "steel bracelet",
+        "complication": null,
+        "aesthetic": null
+      },
+      "first_seen": "2026-12-24T20:01:09+00:00",
       "is_new": true
     },
     {
@@ -1449,6 +2237,31 @@
         "aesthetic": null
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
+      "is_new": false
+    },
+    {
+      "id": "e11d5abb26e1da39",
+      "source": "Analog:Shift",
+      "title": "BALL Engineer M Pioneer",
+      "brand": "Ball",
+      "price": 2850.0,
+      "currency": "USD",
+      "url": "https://www.analogshift.com/products/ball-engineer-m-pioneer-asb012",
+      "image": "https://cdn.shopify.com/s/files/1/0809/1255/files/ASB012_NM9032C-S2C-BE2_02.jpg?v=1797462645",
+      "posted_at": "2026-12-16T21:36:15-05:00",
+      "available": true,
+      "condition": "unknown",
+      "box_papers": "unknown",
+      "box": "unknown",
+      "year": null,
+      "attributes": {
+        "case_mm": 40.0,
+        "dial": "blue",
+        "bracelet": "steel bracelet",
+        "complication": null,
+        "aesthetic": null
+      },
+      "first_seen": "2026-12-24T20:01:09+00:00",
       "is_new": true
     },
     {
@@ -1474,6 +2287,31 @@
         "aesthetic": "racing"
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
+      "is_new": false
+    },
+    {
+      "id": "f07bb901f7d5b6b4",
+      "source": "Analog:Shift",
+      "title": "BALL Engineer M Pioneer",
+      "brand": "Ball",
+      "price": 2850.0,
+      "currency": "USD",
+      "url": "https://www.analogshift.com/products/ball-engineer-m-pioneer-asb011",
+      "image": "https://cdn.shopify.com/s/files/1/0809/1255/files/ASB011_NM9032C-S2C-BE1_02.jpg?v=1797462594",
+      "posted_at": "2026-12-16T21:34:02-05:00",
+      "available": true,
+      "condition": "unknown",
+      "box_papers": "unknown",
+      "box": "unknown",
+      "year": null,
+      "attributes": {
+        "case_mm": 40.0,
+        "dial": "blue",
+        "bracelet": "steel bracelet",
+        "complication": null,
+        "aesthetic": null
+      },
+      "first_seen": "2026-12-24T20:01:09+00:00",
       "is_new": true
     },
     {
@@ -1499,6 +2337,31 @@
         "aesthetic": "racing"
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
+      "is_new": false
+    },
+    {
+      "id": "ce556bbd9aa3adc3",
+      "source": "Analog:Shift",
+      "title": "BALL Engineer M Marvelight 43",
+      "brand": "Ball",
+      "price": 1950.0,
+      "currency": "USD",
+      "url": "https://www.analogshift.com/products/ball-engineer-m-marvelight-43-40993733",
+      "image": "https://cdn.shopify.com/s/files/1/0809/1255/files/ASB010_NM2128C-S1C-BK_02.jpg?v=1797462564",
+      "posted_at": "2026-12-16T18:32:01-05:00",
+      "available": true,
+      "condition": "unknown",
+      "box_papers": "unknown",
+      "box": "unknown",
+      "year": null,
+      "attributes": {
+        "case_mm": 43.0,
+        "dial": "black",
+        "bracelet": "steel bracelet",
+        "complication": null,
+        "aesthetic": null
+      },
+      "first_seen": "2026-12-24T20:01:09+00:00",
       "is_new": true
     },
     {
@@ -1524,6 +2387,31 @@
         "aesthetic": "field"
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
+      "is_new": false
+    },
+    {
+      "id": "3c8cd3cec96ca926",
+      "source": "Analog:Shift",
+      "title": "BALL Engineer M Marvelight 40",
+      "brand": "Ball",
+      "price": 1950.0,
+      "currency": "USD",
+      "url": "https://www.analogshift.com/products/ball-engineer-m-marvelight-40-40993732",
+      "image": "https://cdn.shopify.com/s/files/1/0809/1255/files/ASB009_NM9032C-S1CJ-BK_02.jpg?v=1797462544",
+      "posted_at": "2026-12-16T18:30:36-05:00",
+      "available": true,
+      "condition": "unknown",
+      "box_papers": "unknown",
+      "box": "unknown",
+      "year": null,
+      "attributes": {
+        "case_mm": 40.0,
+        "dial": "black",
+        "bracelet": "steel bracelet",
+        "complication": null,
+        "aesthetic": null
+      },
+      "first_seen": "2026-12-24T20:01:09+00:00",
       "is_new": true
     },
     {
@@ -1549,6 +2437,31 @@
         "aesthetic": null
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
+      "is_new": false
+    },
+    {
+      "id": "235f2fda5eca4f1b",
+      "source": "Analog:Shift",
+      "title": "BALL Engineer M Marvelight 40",
+      "brand": "Ball",
+      "price": 1950.0,
+      "currency": "USD",
+      "url": "https://www.analogshift.com/products/ball-engineer-m-marvelight-40-asb008",
+      "image": "https://cdn.shopify.com/s/files/1/0809/1255/files/ASB008_NM9032C-S1CJ-BE_02.jpg?v=1797462527",
+      "posted_at": "2026-12-16T18:28:55-05:00",
+      "available": true,
+      "condition": "unknown",
+      "box_papers": "unknown",
+      "box": "unknown",
+      "year": null,
+      "attributes": {
+        "case_mm": 40.0,
+        "dial": "blue",
+        "bracelet": "steel bracelet",
+        "complication": null,
+        "aesthetic": null
+      },
+      "first_seen": "2026-12-24T20:01:09+00:00",
       "is_new": true
     },
     {
@@ -1574,6 +2487,31 @@
         "aesthetic": null
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
+      "is_new": false
+    },
+    {
+      "id": "bc024cad5fc02889",
+      "source": "Analog:Shift",
+      "title": "BALL Engineer III Marvelight Chronometer Day-Date",
+      "brand": "Ball",
+      "price": 1850.0,
+      "currency": "USD",
+      "url": "https://www.analogshift.com/products/ball-engineer-iii-marvelight-chronometer-day-date-asb007",
+      "image": "https://cdn.shopify.com/s/files/1/0809/1255/files/ASB007_NM9036C-S1C-IBE_02.jpg?v=1797462451",
+      "posted_at": "2026-12-16T18:26:34-05:00",
+      "available": true,
+      "condition": "unknown",
+      "box_papers": "unknown",
+      "box": "unknown",
+      "year": null,
+      "attributes": {
+        "case_mm": 40.0,
+        "dial": "blue",
+        "bracelet": "steel bracelet",
+        "complication": "day-date",
+        "aesthetic": null
+      },
+      "first_seen": "2026-12-24T20:01:09+00:00",
       "is_new": true
     },
     {
@@ -1599,6 +2537,31 @@
         "aesthetic": "racing"
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
+      "is_new": false
+    },
+    {
+      "id": "e99266335e4de226",
+      "source": "Analog:Shift",
+      "title": "BALL Engineer III Marvelight Chronometer Day-Date",
+      "brand": "Ball",
+      "price": 1850.0,
+      "currency": "USD",
+      "url": "https://www.analogshift.com/products/ball-engineer-iii-marvelight-chronometer-day-date-asb006",
+      "image": "https://cdn.shopify.com/s/files/1/0809/1255/files/ASB006_NM9036C-S1C-GR_02.jpg?v=1797462448",
+      "posted_at": "2026-12-16T18:23:59-05:00",
+      "available": true,
+      "condition": "unknown",
+      "box_papers": "unknown",
+      "box": "unknown",
+      "year": null,
+      "attributes": {
+        "case_mm": 40.0,
+        "dial": "green",
+        "bracelet": "steel bracelet",
+        "complication": "day-date",
+        "aesthetic": null
+      },
+      "first_seen": "2026-12-24T20:01:09+00:00",
       "is_new": true
     },
     {
@@ -1624,6 +2587,31 @@
         "aesthetic": "racing"
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
+      "is_new": false
+    },
+    {
+      "id": "5e6192094774fe73",
+      "source": "Analog:Shift",
+      "title": "BALL Engineer III Legend II",
+      "brand": "Ball",
+      "price": 1750.0,
+      "currency": "USD",
+      "url": "https://www.analogshift.com/products/ball-engineer-iii-legend-ii-asb005",
+      "image": "https://cdn.shopify.com/s/files/1/0809/1255/files/ASB005_NM9016C-S5C-BE_02.jpg?v=1797462444",
+      "posted_at": "2026-12-16T18:21:09-05:00",
+      "available": true,
+      "condition": "unknown",
+      "box_papers": "unknown",
+      "box": "unknown",
+      "year": null,
+      "attributes": {
+        "case_mm": 40.0,
+        "dial": "blue",
+        "bracelet": "steel bracelet",
+        "complication": null,
+        "aesthetic": null
+      },
+      "first_seen": "2026-12-24T20:01:09+00:00",
       "is_new": true
     },
     {
@@ -1649,6 +2637,31 @@
         "aesthetic": null
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
+      "is_new": false
+    },
+    {
+      "id": "d9dea6ee09723e89",
+      "source": "Analog:Shift",
+      "title": "BALL Engineer Hydrocarbon EOD",
+      "brand": "Ball",
+      "price": 2950.0,
+      "currency": "USD",
+      "url": "https://www.analogshift.com/products/ball-engineer-hydrocarbon-eod-asb004",
+      "image": "https://cdn.shopify.com/s/files/1/0809/1255/files/ASB004_DM3200A-S2C-BK_02.jpg?v=1797462442",
+      "posted_at": "2026-12-16T18:19:29-05:00",
+      "available": true,
+      "condition": "unknown",
+      "box_papers": "unknown",
+      "box": "unknown",
+      "year": null,
+      "attributes": {
+        "case_mm": 42.0,
+        "dial": "black",
+        "bracelet": "steel bracelet",
+        "complication": null,
+        "aesthetic": null
+      },
+      "first_seen": "2026-12-24T20:01:09+00:00",
       "is_new": true
     },
     {
@@ -1674,6 +2687,31 @@
         "aesthetic": null
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
+      "is_new": false
+    },
+    {
+      "id": "c23f41c123e9bcdc",
+      "source": "Analog:Shift",
+      "title": "BALL Engineer Hydrocarbon DeepQUEST II Ceramic",
+      "brand": "Ball",
+      "price": 2950.0,
+      "currency": "USD",
+      "url": "https://www.analogshift.com/products/ball-engineer-hydrocarbon-deepquest-ii-ceramic-asb003",
+      "image": "https://cdn.shopify.com/s/files/1/0809/1255/files/ASB003_DM3002A-S4CJ-GR_02.jpg?v=1797462439",
+      "posted_at": "2026-12-16T18:17:18-05:00",
+      "available": true,
+      "condition": "unknown",
+      "box_papers": "unknown",
+      "box": "unknown",
+      "year": null,
+      "attributes": {
+        "case_mm": 42.0,
+        "dial": "green",
+        "bracelet": "steel bracelet",
+        "complication": null,
+        "aesthetic": null
+      },
+      "first_seen": "2026-12-24T20:01:09+00:00",
       "is_new": true
     },
     {
@@ -1699,6 +2737,31 @@
         "aesthetic": null
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
+      "is_new": false
+    },
+    {
+      "id": "032b93c345a6482f",
+      "source": "Analog:Shift",
+      "title": "BALL Engineer Hydrocarbon DeepQUEST II Ceramic",
+      "brand": "Ball",
+      "price": 2950.0,
+      "currency": "USD",
+      "url": "https://www.analogshift.com/products/ball-engineer-hydrocarbon-deepquest-ii-ceramic-asb002",
+      "image": "https://cdn.shopify.com/s/files/1/0809/1255/files/ASB002_DM3002A-S4CJ-BK_02.jpg?v=1797462436",
+      "posted_at": "2026-12-16T18:13:58-05:00",
+      "available": true,
+      "condition": "unknown",
+      "box_papers": "unknown",
+      "box": "unknown",
+      "year": null,
+      "attributes": {
+        "case_mm": 42.0,
+        "dial": "black",
+        "bracelet": "steel bracelet",
+        "complication": null,
+        "aesthetic": null
+      },
+      "first_seen": "2026-12-24T20:01:09+00:00",
       "is_new": true
     },
     {
@@ -1724,6 +2787,31 @@
         "aesthetic": null
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
+      "is_new": false
+    },
+    {
+      "id": "85253cffa5960f95",
+      "source": "Analog:Shift",
+      "title": "BALL Engineer Hydrocarbon AeroGMT II",
+      "brand": "Ball",
+      "price": 2750.0,
+      "currency": "USD",
+      "url": "https://www.analogshift.com/products/ball-engineer-hydrocarbon-aerogmt-ii-asb001",
+      "image": "https://cdn.shopify.com/s/files/1/0809/1255/files/ASB001_DG2118C-S3C-BE_02.jpg?v=1797462256",
+      "posted_at": "2026-12-16T18:10:36-05:00",
+      "available": true,
+      "condition": "unknown",
+      "box_papers": "unknown",
+      "box": "unknown",
+      "year": null,
+      "attributes": {
+        "case_mm": 40.0,
+        "dial": "blue",
+        "bracelet": "steel bracelet",
+        "complication": null,
+        "aesthetic": null
+      },
+      "first_seen": "2026-12-24T20:01:09+00:00",
       "is_new": true
     },
     {
@@ -1749,6 +2837,31 @@
         "aesthetic": null
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
+      "is_new": false
+    },
+    {
+      "id": "b63d58ff4d62c2c0",
+      "source": "Analog:Shift",
+      "title": "Bulova Accutron 'Woody' Ladies",
+      "brand": "Bulova",
+      "price": 1150.0,
+      "currency": "USD",
+      "url": "https://www.analogshift.com/products/bulova-accutron-woody-ladies-as12932",
+      "image": "https://cdn.shopify.com/s/files/1/0809/1255/files/AS12932_40993595_ACCUTRON_2301LADIESWOODY_Woody-N5-5.jpg?v=1797435331",
+      "posted_at": "2026-12-16T15:15:55-05:00",
+      "available": true,
+      "condition": "good",
+      "box_papers": "unknown",
+      "box": "unknown",
+      "year": null,
+      "attributes": {
+        "case_mm": null,
+        "dial": null,
+        "bracelet": "steel bracelet",
+        "complication": null,
+        "aesthetic": null
+      },
+      "first_seen": "2026-12-24T20:01:09+00:00",
       "is_new": true
     },
     {
@@ -1774,6 +2887,31 @@
         "aesthetic": null
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
+      "is_new": false
+    },
+    {
+      "id": "4182f2e082d29dfc",
+      "source": "Analog:Shift",
+      "title": "Tudor Royal",
+      "brand": "Tudor",
+      "price": 2750.0,
+      "currency": "USD",
+      "url": "https://www.analogshift.com/products/tudor-royal-as13044",
+      "image": "https://cdn.shopify.com/s/files/1/0809/1255/files/AS13044_40993655_TUDOR_ROYAL_28500-6.jpg?v=1796331864",
+      "posted_at": "2026-12-15T14:44:30-05:00",
+      "available": true,
+      "condition": "unknown",
+      "box_papers": "unknown",
+      "box": "unknown",
+      "year": null,
+      "attributes": {
+        "case_mm": 38.0,
+        "dial": null,
+        "bracelet": "steel bracelet",
+        "complication": null,
+        "aesthetic": null
+      },
+      "first_seen": "2026-12-24T20:01:09+00:00",
       "is_new": true
     },
     {
@@ -1799,6 +2937,31 @@
         "aesthetic": null
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
+      "is_new": false
+    },
+    {
+      "id": "cae52f9bc5c61692",
+      "source": "Analog:Shift",
+      "title": "Zodiac Astro II 'Mystery Dial'",
+      "brand": "Zodiac",
+      "price": 1500.0,
+      "currency": "USD",
+      "url": "https://www.analogshift.com/products/zodiac-astro-ii-mystery-dial-as13012",
+      "image": "https://cdn.shopify.com/s/files/1/0809/1255/files/AS13012_40993641_ZODIAC_ASTROII_1082889-5.jpg?v=1796063488",
+      "posted_at": "2026-12-15T09:55:06-05:00",
+      "available": true,
+      "condition": "excellent",
+      "box_papers": "unknown",
+      "box": "unknown",
+      "year": null,
+      "attributes": {
+        "case_mm": 38.0,
+        "dial": null,
+        "bracelet": "steel bracelet",
+        "complication": null,
+        "aesthetic": null
+      },
+      "first_seen": "2026-12-24T20:01:09+00:00",
       "is_new": true
     },
     {
@@ -1824,6 +2987,31 @@
         "aesthetic": null
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
+      "is_new": false
+    },
+    {
+      "id": "f32abe2df79dfcf2",
+      "source": "Analog:Shift",
+      "title": "Omega Speedmaster Mark II 'Racing Dial'",
+      "brand": "Omega",
+      "price": 4950.0,
+      "currency": "USD",
+      "url": "https://www.analogshift.com/products/omega-speedmaster-mark-ii-racing-dial-as12944",
+      "image": "https://cdn.shopify.com/s/files/1/0809/1255/files/AS12944_40960419_OMEGA_SPEEDMASTERMKIIRACINGDIAL_145.014-6.jpg?v=1794860154",
+      "posted_at": "2026-11-24T13:32:34-05:00",
+      "available": true,
+      "condition": "unknown",
+      "box_papers": "unknown",
+      "box": "unknown",
+      "year": null,
+      "attributes": {
+        "case_mm": null,
+        "dial": "black",
+        "bracelet": null,
+        "complication": "chronograph",
+        "aesthetic": "racing"
+      },
+      "first_seen": "2026-12-24T20:01:09+00:00",
       "is_new": true
     },
     {
@@ -1849,6 +3037,31 @@
         "aesthetic": null
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
+      "is_new": false
+    },
+    {
+      "id": "b7adf59fd1a994e5",
+      "source": "Analog:Shift",
+      "title": "Certina DS 'Polerouter'",
+      "brand": "Certina",
+      "price": 1800.0,
+      "currency": "USD",
+      "url": "https://www.analogshift.com/products/certina-ds-polerouter-as13013",
+      "image": "https://cdn.shopify.com/s/files/1/0809/1255/files/AS13013_40993642_CERTINA_DS_5801-112-9.jpg?v=1795487670",
+      "posted_at": "2026-11-23T21:38:15-05:00",
+      "available": true,
+      "condition": "unknown",
+      "box_papers": "unknown",
+      "box": "unknown",
+      "year": null,
+      "attributes": {
+        "case_mm": 36.0,
+        "dial": "silver",
+        "bracelet": null,
+        "complication": null,
+        "aesthetic": null
+      },
+      "first_seen": "2026-12-24T20:01:09+00:00",
       "is_new": true
     },
     {
@@ -1874,6 +3087,31 @@
         "aesthetic": null
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
+      "is_new": false
+    },
+    {
+      "id": "2fbe9155abd7be40",
+      "source": "Analog:Shift",
+      "title": "IWC Calibre 89",
+      "brand": "IWC",
+      "price": 4950.0,
+      "currency": "USD",
+      "url": "https://www.analogshift.com/products/iwc-calibre-89-as12973",
+      "image": "https://cdn.shopify.com/s/files/1/0809/1255/files/AS12973_40970154_IWC_CAL89CALATRAVA-5.jpg?v=1794239499",
+      "posted_at": "2026-11-16T11:54:41-05:00",
+      "available": true,
+      "condition": "unknown",
+      "box_papers": "unknown",
+      "box": "unknown",
+      "year": null,
+      "attributes": {
+        "case_mm": 36.0,
+        "dial": "white",
+        "bracelet": null,
+        "complication": null,
+        "aesthetic": null
+      },
+      "first_seen": "2026-12-24T20:01:09+00:00",
       "is_new": true
     },
     {
@@ -1899,6 +3137,31 @@
         "aesthetic": null
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
+      "is_new": false
+    },
+    {
+      "id": "cda9e66e9739ae17",
+      "source": "Analog:Shift",
+      "title": "Concord 'La Costa'",
+      "brand": "Concord",
+      "price": 2950.0,
+      "currency": "USD",
+      "url": "https://www.analogshift.com/products/concord-la-costa-as12965",
+      "image": "https://cdn.shopify.com/s/files/1/0809/1255/files/AS12965_40993620_CONCORD_BLKSTEELVINTAGE-5_decd4114-7532-481c-8e87-4bd45b4a9a76.jpg?v=1793654122",
+      "posted_at": "2026-11-13T16:43:56-05:00",
+      "available": true,
+      "condition": "unknown",
+      "box_papers": "unknown",
+      "box": "unknown",
+      "year": 1985,
+      "attributes": {
+        "case_mm": 30.0,
+        "dial": "black",
+        "bracelet": "steel bracelet",
+        "complication": null,
+        "aesthetic": null
+      },
+      "first_seen": "2026-12-24T20:01:09+00:00",
       "is_new": true
     },
     {
@@ -1924,6 +3187,31 @@
         "aesthetic": null
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
+      "is_new": false
+    },
+    {
+      "id": "aee189f41428b6bc",
+      "source": "Analog:Shift",
+      "title": "Hamilton Khaki Field Mechanical 'L.L. Bean'",
+      "brand": "Hamilton",
+      "price": 1095.0,
+      "currency": "USD",
+      "url": "https://www.analogshift.com/products/hamilton-khaki-field-mechanical-l-l-bean-as12941",
+      "image": "https://cdn.shopify.com/s/files/1/0809/1255/files/AS12941_40993604_HAMILTON_L.L.BEANFIELDMANUAL_870980-10.jpg?v=1794237712",
+      "posted_at": "2026-11-13T16:32:19-05:00",
+      "available": true,
+      "condition": "excellent",
+      "box_papers": "unknown",
+      "box": "unknown",
+      "year": null,
+      "attributes": {
+        "case_mm": null,
+        "dial": "black",
+        "bracelet": null,
+        "complication": null,
+        "aesthetic": "field"
+      },
+      "first_seen": "2026-12-24T20:01:09+00:00",
       "is_new": true
     },
     {
@@ -1949,6 +3237,31 @@
         "aesthetic": null
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
+      "is_new": false
+    },
+    {
+      "id": "4929ff31ae9e8993",
+      "source": "Analog:Shift",
+      "title": "Hamilton Masterpiece",
+      "brand": "Hamilton",
+      "price": 2450.0,
+      "currency": "USD",
+      "url": "https://www.analogshift.com/products/hamilton-masterpiece-as12700",
+      "image": "https://cdn.shopify.com/s/files/1/0809/1255/files/AS12700_40993482_HAMILTON_MASTERPIECE-5.jpg?v=1793653771",
+      "posted_at": "2026-11-12T12:59:38-05:00",
+      "available": true,
+      "condition": "unknown",
+      "box_papers": "unknown",
+      "box": "unknown",
+      "year": null,
+      "attributes": {
+        "case_mm": 33.0,
+        "dial": null,
+        "bracelet": null,
+        "complication": null,
+        "aesthetic": null
+      },
+      "first_seen": "2026-12-24T20:01:09+00:00",
       "is_new": true
     },
     {
@@ -1974,6 +3287,31 @@
         "aesthetic": null
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
+      "is_new": false
+    },
+    {
+      "id": "0051a6584aed3819",
+      "source": "Analog:Shift",
+      "title": "IWC Pilot's Chronograph",
+      "brand": "IWC",
+      "price": 4950.0,
+      "currency": "USD",
+      "url": "https://www.analogshift.com/products/iwc-pilots-chronograph-as12987",
+      "image": "https://cdn.shopify.com/s/files/1/0809/1255/files/AS12987_40970155_IWC_PILOT_IW371704-5.jpg?v=1793653678",
+      "posted_at": "2026-11-11T08:07:26-05:00",
+      "available": true,
+      "condition": "excellent",
+      "box_papers": "unknown",
+      "box": "unknown",
+      "year": 2006,
+      "attributes": {
+        "case_mm": 42.0,
+        "dial": null,
+        "bracelet": "steel bracelet",
+        "complication": "chronograph",
+        "aesthetic": "pilot"
+      },
+      "first_seen": "2026-12-24T20:01:09+00:00",
       "is_new": true
     },
     {
@@ -1999,6 +3337,31 @@
         "aesthetic": null
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
+      "is_new": false
+    },
+    {
+      "id": "e4b4f4494c0eb531",
+      "source": "Analog:Shift",
+      "title": "Omega Chronostop Driver",
+      "brand": "Omega",
+      "price": 2500.0,
+      "currency": "USD",
+      "url": "https://www.analogshift.com/products/omega-chronostop-driver-as12852",
+      "image": "https://cdn.shopify.com/s/files/1/0809/1255/files/AS12852_40960415_OMEGA_CHRONOSTOPDIVER_145.010-6.jpg?v=1793292668",
+      "posted_at": "2026-11-03T07:03:46-05:00",
+      "available": true,
+      "condition": "unknown",
+      "box_papers": "unknown",
+      "box": "unknown",
+      "year": null,
+      "attributes": {
+        "case_mm": null,
+        "dial": "grey",
+        "bracelet": null,
+        "complication": null,
+        "aesthetic": null
+      },
+      "first_seen": "2026-12-24T20:01:09+00:00",
       "is_new": true
     },
     {
@@ -2024,6 +3387,31 @@
         "aesthetic": null
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
+      "is_new": false
+    },
+    {
+      "id": "a1ebfca1d98996d2",
+      "source": "Analog:Shift",
+      "title": "S.U.F Helsinki 180",
+      "brand": "S.U.F Helsinki",
+      "price": 3950.0,
+      "currency": "USD",
+      "url": "https://www.analogshift.com/products/s-u-f-helsinki-180-as12888",
+      "image": "https://cdn.shopify.com/s/files/1/0809/1255/files/AS12888_40993575_S.U.F_HELINKSKISALMON-5.jpg?v=1793312824",
+      "posted_at": "2026-10-29T18:30:07-04:00",
+      "available": true,
+      "condition": "excellent",
+      "box_papers": "unknown",
+      "box": "unknown",
+      "year": null,
+      "attributes": {
+        "case_mm": 38.7,
+        "dial": "salmon",
+        "bracelet": null,
+        "complication": null,
+        "aesthetic": null
+      },
+      "first_seen": "2026-12-24T20:01:09+00:00",
       "is_new": true
     },
     {
@@ -2049,6 +3437,31 @@
         "aesthetic": "racing"
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
+      "is_new": false
+    },
+    {
+      "id": "dc2ed716194fe604",
+      "source": "Analog:Shift",
+      "title": "Omega Military",
+      "brand": "Omega",
+      "price": 2950.0,
+      "currency": "USD",
+      "url": "https://www.analogshift.com/products/omega-military-as12702",
+      "image": "https://cdn.shopify.com/s/files/1/0809/1255/files/AS12702_40960402_OMEGA_MILITARY-6-2.jpg?v=1793208279",
+      "posted_at": "2026-10-29T11:01:29-04:00",
+      "available": true,
+      "condition": "unknown",
+      "box_papers": "unknown",
+      "box": "unknown",
+      "year": null,
+      "attributes": {
+        "case_mm": 34.5,
+        "dial": "black",
+        "bracelet": "leather strap",
+        "complication": null,
+        "aesthetic": "field"
+      },
+      "first_seen": "2026-12-24T20:01:09+00:00",
       "is_new": true
     },
     {
@@ -2074,6 +3487,31 @@
         "aesthetic": null
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
+      "is_new": false
+    },
+    {
+      "id": "d6a45ed83d88e0f9",
+      "source": "Analog:Shift",
+      "title": "Gevril Tribeca 'Paul Newman' Chronograph Re-Issue",
+      "brand": "Gevril",
+      "price": 4350.0,
+      "currency": "USD",
+      "url": "https://www.analogshift.com/products/gevril-tribeca-paul-newman-chronograph-re-issue-as12883",
+      "image": "https://cdn.shopify.com/s/files/1/0809/1255/files/AS12883_40993570_GEVRIL_WHBLKSUB--5.jpg?v=1791474563",
+      "posted_at": "2026-10-23T16:55:22-04:00",
+      "available": true,
+      "condition": "unknown",
+      "box_papers": "unknown",
+      "box": "unknown",
+      "year": null,
+      "attributes": {
+        "case_mm": 37.0,
+        "dial": "white",
+        "bracelet": "steel bracelet",
+        "complication": "chronograph",
+        "aesthetic": "racing"
+      },
+      "first_seen": "2026-12-24T20:01:09+00:00",
       "is_new": true
     },
     {
@@ -2099,6 +3537,31 @@
         "aesthetic": null
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
+      "is_new": false
+    },
+    {
+      "id": "6442ded94f498792",
+      "source": "Analog:Shift",
+      "title": "Croton Chronomaster Aviator Sea Diver",
+      "brand": "Croton",
+      "price": 2370.0,
+      "currency": "USD",
+      "url": "https://www.analogshift.com/products/croton-chronomaster-aviator-sea-diver-as08829",
+      "image": "https://cdn.shopify.com/s/files/1/0809/1255/files/AS08829_40991507_CROTON_CHRONOMASTERAVIATORSEADIVER_105-9870-5_cc221179-fdca-42e5-8031-11b9ab3d5861.jpg?v=1790440793",
+      "posted_at": "2026-10-22T17:28:40-04:00",
+      "available": true,
+      "condition": "unknown",
+      "box_papers": "unknown",
+      "box": "unknown",
+      "year": null,
+      "attributes": {
+        "case_mm": null,
+        "dial": null,
+        "bracelet": null,
+        "complication": null,
+        "aesthetic": "dive"
+      },
+      "first_seen": "2026-12-24T20:01:09+00:00",
       "is_new": true
     },
     {
@@ -2124,6 +3587,31 @@
         "aesthetic": null
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
+      "is_new": false
+    },
+    {
+      "id": "fd856e45c98a80db",
+      "source": "Analog:Shift",
+      "title": "Eska 'Royce' Ellipse",
+      "brand": "Eska",
+      "price": 1650.0,
+      "currency": "USD",
+      "url": "https://www.analogshift.com/products/eska-royce-ellipse-as12307",
+      "image": "https://cdn.shopify.com/s/files/1/0809/1255/files/AS12307_40993285_ESKA_ROYCEELLIPTICAL-6.jpg?v=1788366850",
+      "posted_at": "2026-10-22T17:25:31-04:00",
+      "available": true,
+      "condition": "unknown",
+      "box_papers": "unknown",
+      "box": "unknown",
+      "year": null,
+      "attributes": {
+        "case_mm": null,
+        "dial": null,
+        "bracelet": null,
+        "complication": null,
+        "aesthetic": null
+      },
+      "first_seen": "2026-12-24T20:01:09+00:00",
       "is_new": true
     },
     {
@@ -2149,6 +3637,31 @@
         "aesthetic": null
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
+      "is_new": false
+    },
+    {
+      "id": "5abe8db1fa267411",
+      "source": "Analog:Shift",
+      "title": "IWC Pilot's Chronograph 'Spitfire'",
+      "brand": "IWC",
+      "price": 4500.0,
+      "currency": "USD",
+      "url": "https://www.analogshift.com/products/iwc-pilots-chronograph-spitfire-as12862",
+      "image": "https://cdn.shopify.com/s/files/1/0809/1255/files/AS12862_40970151_IWC_SPITFIREPILOTCHRONOGRAPH_IWC371705--6.jpg?v=1792684453",
+      "posted_at": "2026-10-22T11:59:07-04:00",
+      "available": true,
+      "condition": "unknown",
+      "box_papers": "unknown",
+      "box": "unknown",
+      "year": null,
+      "attributes": {
+        "case_mm": 42.0,
+        "dial": "white",
+        "bracelet": "steel bracelet",
+        "complication": "chronograph",
+        "aesthetic": "pilot"
+      },
+      "first_seen": "2026-12-24T20:01:09+00:00",
       "is_new": true
     },
     {
@@ -2174,6 +3687,31 @@
         "aesthetic": "dress"
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
+      "is_new": false
+    },
+    {
+      "id": "eb3f2b7933e0b330",
+      "source": "Analog:Shift",
+      "title": "Cartier Ballon Bleu",
+      "brand": "Cartier",
+      "price": 4500.0,
+      "currency": "USD",
+      "url": "https://www.analogshift.com/products/cartier-ballon-bleu-as12710",
+      "image": "https://cdn.shopify.com/s/files/1/0809/1255/files/AS12710_40950638_CARTIER_BALLONBLEU31MMSS--5.jpg?v=1790088084",
+      "posted_at": "2026-10-14T08:26:00-04:00",
+      "available": true,
+      "condition": "unknown",
+      "box_papers": "unknown",
+      "box": "unknown",
+      "year": null,
+      "attributes": {
+        "case_mm": 28.0,
+        "dial": null,
+        "bracelet": "steel bracelet",
+        "complication": null,
+        "aesthetic": null
+      },
+      "first_seen": "2026-12-24T20:01:09+00:00",
       "is_new": true
     },
     {
@@ -2199,6 +3737,31 @@
         "aesthetic": "dive"
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
+      "is_new": false
+    },
+    {
+      "id": "1590e7dac7066286",
+      "source": "Analog:Shift",
+      "title": "Bulova Accutron 'Brown Fumé'",
+      "brand": "Bulova",
+      "price": 970.0,
+      "currency": "USD",
+      "url": "https://www.analogshift.com/products/bulova-accutron-brown-fume-as12344",
+      "image": "https://cdn.shopify.com/s/files/1/0809/1255/files/AS12344_40993308_ACCUTRON_GOLDFILLEDBROWNFUME_2210--6.jpg?v=1789672387",
+      "posted_at": "2026-10-13T08:46:25-04:00",
+      "available": true,
+      "condition": "unknown",
+      "box_papers": "unknown",
+      "box": "unknown",
+      "year": 1973,
+      "attributes": {
+        "case_mm": null,
+        "dial": "champagne",
+        "bracelet": "steel bracelet",
+        "complication": null,
+        "aesthetic": null
+      },
+      "first_seen": "2026-12-24T20:01:09+00:00",
       "is_new": true
     },
     {
@@ -2224,6 +3787,31 @@
         "aesthetic": "dive"
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
+      "is_new": false
+    },
+    {
+      "id": "41446e7c8c9e08fa",
+      "source": "Analog:Shift",
+      "title": "Yema Spationaute ISS",
+      "brand": "Yema",
+      "price": 1950.0,
+      "currency": "USD",
+      "url": "https://www.analogshift.com/products/yema-spationaute-iss-as12854",
+      "image": "https://cdn.shopify.com/s/files/1/0809/1255/files/AS12854_40993561_YEMA_SPATIONAUTEISS_L50066-6.jpg?v=1790881289",
+      "posted_at": "2026-10-01T15:56:21-04:00",
+      "available": true,
+      "condition": "unknown",
+      "box_papers": "unknown",
+      "box": "unknown",
+      "year": null,
+      "attributes": {
+        "case_mm": null,
+        "dial": "blue",
+        "bracelet": "mesh",
+        "complication": null,
+        "aesthetic": null
+      },
+      "first_seen": "2026-12-24T20:01:09+00:00",
       "is_new": true
     },
     {
@@ -2249,6 +3837,31 @@
         "aesthetic": null
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
+      "is_new": false
+    },
+    {
+      "id": "e5dae2e04e9e57ca",
+      "source": "Analog:Shift",
+      "title": "IWC Pilot's Chronograph 'Spitfire'",
+      "brand": "IWC",
+      "price": 4950.0,
+      "currency": "USD",
+      "url": "https://www.analogshift.com/products/iwc-pilots-chronograph-spitfire-as12807",
+      "image": "https://cdn.shopify.com/s/files/1/0809/1255/files/AS12807_40970150_IWC_SPITFIREPILOTCHRONO_IW371705--6.jpg?v=1789385352",
+      "posted_at": "2026-09-30T21:02:34-04:00",
+      "available": true,
+      "condition": "unknown",
+      "box_papers": "unknown",
+      "box": "unknown",
+      "year": null,
+      "attributes": {
+        "case_mm": 42.0,
+        "dial": "white",
+        "bracelet": "steel bracelet",
+        "complication": "chronograph",
+        "aesthetic": "pilot"
+      },
+      "first_seen": "2026-12-24T20:01:09+00:00",
       "is_new": true
     },
     {
@@ -2274,1507 +3887,7 @@
         "aesthetic": "dive"
       },
       "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
-    },
-    {
-      "id": "0047d99e05040ced",
-      "source": "Windup Watch Shop",
-      "title": "Frankfurt GMT 40mm (2026)",
-      "brand": "Laco",
-      "price": 2220.0,
-      "currency": "USD",
-      "url": "https://windupwatchshop.com/products/frankfurt-gmt-40mm-2026",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/products/LACO_FRANKFURT_GGMT_LEAD.jpg?v=1688653985",
-      "posted_at": "2026-07-29T18:29:57-04:00",
-      "available": true,
-      "condition": "unknown",
-      "box_papers": "unknown",
-      "box": "unknown",
-      "year": 2026,
-      "attributes": {
-        "case_mm": 40.0,
-        "dial": "black",
-        "bracelet": null,
-        "complication": "gmt",
-        "aesthetic": null
-      },
-      "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
-    },
-    {
-      "id": "111f31fd13f777cc",
-      "source": "Windup Watch Shop",
-      "title": "Bremerhaven 39 Handwinding | Black Dial",
-      "brand": "Laco",
-      "price": 1560.0,
-      "currency": "USD",
-      "url": "https://windupwatchshop.com/products/bremerhaven-39-handwinding-black-dial",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/Laco_Bremerhaven39_Index1_3f055fbf-e236-469a-9871-638116ea192e.jpg?v=1785362380",
-      "posted_at": "2026-07-29T17:04:11-04:00",
-      "available": true,
-      "condition": "unknown",
-      "box_papers": "unknown",
-      "box": "unknown",
-      "year": null,
-      "attributes": {
-        "case_mm": 39.0,
-        "dial": "black",
-        "bracelet": null,
-        "complication": null,
-        "aesthetic": null
-      },
-      "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
-    },
-    {
-      "id": "71e8c9688a90e8a5",
-      "source": "Windup Watch Shop",
-      "title": "Bielefeld 39mm Black Dial",
-      "brand": "Laco",
-      "price": 540.0,
-      "currency": "USD",
-      "url": "https://windupwatchshop.com/products/bielefeld-39mm-black-dial",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/Laco_Bielefeld_index01_dbe09df3-edf8-4b50-9152-422e83400c98.jpg?v=1785362368",
-      "posted_at": "2026-07-29T16:47:40-04:00",
-      "available": true,
-      "condition": "unknown",
-      "box_papers": "unknown",
-      "box": "unknown",
-      "year": null,
-      "attributes": {
-        "case_mm": 39.0,
-        "dial": "black",
-        "bracelet": "leather strap",
-        "complication": null,
-        "aesthetic": null
-      },
-      "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
-    },
-    {
-      "id": "2362f2f5ef79079d",
-      "source": "Windup Watch Shop",
-      "title": "Altenburg 39mm Automatic",
-      "brand": "Laco",
-      "price": 540.0,
-      "currency": "USD",
-      "url": "https://windupwatchshop.com/products/altenburg-39mm-automatic-black-dial",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/Laco_Altenburg_Index01_5d1fa0f1-2739-4226-97da-b77c183af686.jpg?v=1785357315",
-      "posted_at": "2026-07-29T16:28:41-04:00",
-      "available": true,
-      "condition": "unknown",
-      "box_papers": "unknown",
-      "box": "unknown",
-      "year": null,
-      "attributes": {
-        "case_mm": 39.0,
-        "dial": null,
-        "bracelet": "leather strap",
-        "complication": null,
-        "aesthetic": null
-      },
-      "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
-    },
-    {
-      "id": "edefc33c63d45a20",
-      "source": "Windup Watch Shop",
-      "title": "Bulova Lunar Pilot Black Hole — 98A335",
-      "brand": "Bulova",
-      "price": 1650.0,
-      "currency": "USD",
-      "url": "https://windupwatchshop.com/products/bulova-lunar-pilot-black-hole-98a335",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/Bulova_LP-BlackHole-98A335_Index01.jpg?v=1785175166",
-      "posted_at": "2026-07-29T11:24:53-04:00",
-      "available": true,
-      "condition": "unknown",
-      "box_papers": "unknown",
-      "box": "unknown",
-      "year": null,
-      "attributes": {
-        "case_mm": 41.0,
-        "dial": null,
-        "bracelet": "steel bracelet",
-        "complication": null,
-        "aesthetic": "pilot"
-      },
-      "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
-    },
-    {
-      "id": "128a31ffde5516ad",
-      "source": "Windup Watch Shop",
-      "title": "Venezianico Redentore Bellanotte",
-      "brand": "Venezianico",
-      "price": 850.0,
-      "currency": "USD",
-      "url": "https://windupwatchshop.com/products/venezianico-redentore-bellanotte",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/Venenzianico_Redentore_Bellanotte_8.jpg?v=1784915983",
-      "posted_at": "2026-07-24T17:55:52-04:00",
-      "available": true,
-      "condition": "unknown",
-      "box_papers": "unknown",
-      "box": "unknown",
-      "year": null,
-      "attributes": {
-        "case_mm": 40.0,
-        "dial": null,
-        "bracelet": null,
-        "complication": null,
-        "aesthetic": null
-      },
-      "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
-    },
-    {
-      "id": "dc2f100cb707fb06",
-      "source": "Windup Watch Shop",
-      "title": "Venezianico Nereide Damasco",
-      "brand": "Venezianico",
-      "price": 1495.0,
-      "currency": "USD",
-      "url": "https://windupwatchshop.com/products/venezianico-nereide-damasco",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/Venenzianico_Nereide_Damasco_index01.jpg?v=1784915953",
-      "posted_at": "2026-07-24T17:55:39-04:00",
-      "available": true,
-      "condition": "unknown",
-      "box_papers": "unknown",
-      "box": "unknown",
-      "year": null,
-      "attributes": {
-        "case_mm": 42.0,
-        "dial": null,
-        "bracelet": "leather strap",
-        "complication": null,
-        "aesthetic": null
-      },
-      "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
-    },
-    {
-      "id": "91c3e2a22d82ddad",
-      "source": "Windup Watch Shop",
-      "title": "Croft Mid-Size Automatic Dolphin Project Limited Edition",
-      "brand": "Spinnaker",
-      "price": 425.0,
-      "currency": "USD",
-      "url": "https://windupwatchshop.com/products/croft-mid-size-automatic-dolphin-project-limited-edition",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/Sp-5177_22_index01.jpg?v=1784836850",
-      "posted_at": "2026-07-23T18:01:02-04:00",
-      "available": true,
-      "condition": "unknown",
-      "box_papers": "unknown",
-      "box": "unknown",
-      "year": null,
-      "attributes": {
-        "case_mm": 40.0,
-        "dial": null,
-        "bracelet": "steel bracelet",
-        "complication": null,
-        "aesthetic": null
-      },
-      "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
-    },
-    {
-      "id": "52550789cf6c67d1",
-      "source": "Windup Watch Shop",
-      "title": "Marai (2026 Edition)",
-      "brand": "Nomadic",
-      "price": 1345.0,
-      "currency": "USD",
-      "url": "https://windupwatchshop.com/products/marai-2026-edition",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/Nomadic_Marai401_EA_index01.jpg?v=1784649553",
-      "posted_at": "2026-07-22T12:05:43-04:00",
-      "available": true,
-      "condition": "unknown",
-      "box_papers": "unknown",
-      "box": "unknown",
-      "year": 2026,
-      "attributes": {
-        "case_mm": 40.0,
-        "dial": null,
-        "bracelet": "steel bracelet",
-        "complication": null,
-        "aesthetic": null
-      },
-      "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
-    },
-    {
-      "id": "c3340fde4a6e18b8",
-      "source": "Windup Watch Shop",
-      "title": "Islander Calverton Flight Chronograph Alarm Watch",
-      "brand": "Islander",
-      "price": 379.0,
-      "currency": "USD",
-      "url": "https://windupwatchshop.com/products/islander-calverton-flight-chronograph-alarm-watch",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/Islander_Calverton_Blue_index01.jpg?v=1783454414",
-      "posted_at": "2026-07-08T11:15:01-04:00",
-      "available": true,
-      "condition": "unknown",
-      "box_papers": "unknown",
-      "box": "unknown",
-      "year": null,
-      "attributes": {
-        "case_mm": 41.8,
-        "dial": null,
-        "bracelet": "steel bracelet",
-        "complication": "chronograph",
-        "aesthetic": "racing"
-      },
-      "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
-    },
-    {
-      "id": "51fa8732e19f09bf",
-      "source": "Windup Watch Shop",
-      "title": "Bucintoro 42",
-      "brand": "Venezianico",
-      "price": 2285.0,
-      "currency": "USD",
-      "url": "https://windupwatchshop.com/products/bucintoro-42",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/VENEZIANICO-BUCINTORO-42_8221510_index01.jpg?v=1742304621",
-      "posted_at": "2026-06-30T15:22:43-04:00",
-      "available": true,
-      "condition": "unknown",
-      "box_papers": "unknown",
-      "box": "unknown",
-      "year": null,
-      "attributes": {
-        "case_mm": 42.0,
-        "dial": null,
-        "bracelet": "steel bracelet",
-        "complication": null,
-        "aesthetic": null
-      },
-      "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
-    },
-    {
-      "id": "3ffc8853a15a8968",
-      "source": "Windup Watch Shop",
-      "title": "G-Shock G-LIDE GBX-H5600 Watches",
-      "brand": "G-SHOCK",
-      "price": 330.0,
-      "currency": "USD",
-      "url": "https://windupwatchshop.com/products/g-shock-g-lide-gbx-h5600-watches",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/2026_06_GSHOCK_G-LIDE_GBX-H5600-02_index01.jpg?v=1782763214",
-      "posted_at": "2026-06-29T17:54:04-04:00",
-      "available": true,
-      "condition": "unknown",
-      "box_papers": "unknown",
-      "box": "unknown",
-      "year": null,
-      "attributes": {
-        "case_mm": null,
-        "dial": null,
-        "bracelet": null,
-        "complication": null,
-        "aesthetic": null
-      },
-      "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
-    },
-    {
-      "id": "00d2e19b192137f3",
-      "source": "Windup Watch Shop",
-      "title": "Islander Melville GMT Watch",
-      "brand": "Islander",
-      "price": 399.0,
-      "currency": "USD",
-      "url": "https://windupwatchshop.com/products/islander-melville-gmt-watch",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/Islander_Melville-Golf-Ball_index01.jpg?v=1782756016",
-      "posted_at": "2026-06-29T17:49:58-04:00",
-      "available": true,
-      "condition": "unknown",
-      "box_papers": "unknown",
-      "box": "unknown",
-      "year": null,
-      "attributes": {
-        "case_mm": 40.0,
-        "dial": null,
-        "bracelet": "steel bracelet",
-        "complication": "gmt",
-        "aesthetic": null
-      },
-      "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
-    },
-    {
-      "id": "2ee72f7e113ebc9c",
-      "source": "Windup Watch Shop",
-      "title": "Marathon x Jeep® 41mm Willys — Officer's Field Watch",
-      "brand": "Marathon",
-      "price": 480.0,
-      "currency": "USD",
-      "url": "https://windupwatchshop.com/products/marathon-x-jeep®-41mm-willys-officers-field-watch",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/Jeep_SSGPQ_index01.jpg?v=1782316815",
-      "posted_at": "2026-06-27T11:10:51-04:00",
-      "available": true,
-      "condition": "unknown",
-      "box_papers": "unknown",
-      "box": "unknown",
-      "year": null,
-      "attributes": {
-        "case_mm": 41.0,
-        "dial": null,
-        "bracelet": "leather strap",
-        "complication": null,
-        "aesthetic": "field"
-      },
-      "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
-    },
-    {
-      "id": "f99ccfbd98ce494e",
-      "source": "Windup Watch Shop",
-      "title": "Marathon x Jeep® 41mm Rubicon — Diver's Watch",
-      "brand": "Marathon",
-      "price": 1320.0,
-      "currency": "USD",
-      "url": "https://windupwatchshop.com/products/marathon-x-jeep®-41mm-rubicon-divers-watch",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/Jeep_TSAR_index01.jpg?v=1782324014",
-      "posted_at": "2026-06-27T11:10:32-04:00",
-      "available": true,
-      "condition": "unknown",
-      "box_papers": "unknown",
-      "box": "unknown",
-      "year": null,
-      "attributes": {
-        "case_mm": 41.0,
-        "dial": null,
-        "bracelet": "rubber strap",
-        "complication": null,
-        "aesthetic": "dive"
-      },
-      "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
-    },
-    {
-      "id": "28036aa01b7793a8",
-      "source": "Windup Watch Shop",
-      "title": "Nomadic Fior 555 GMT Watch Collection",
-      "brand": "Nomadic",
-      "price": 2095.0,
-      "currency": "USD",
-      "url": "https://windupwatchshop.com/products/fior-555-gmt-watch",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/Nomadic_FIOR555_18k-index01.jpg?v=1781272875",
-      "posted_at": "2026-06-12T18:42:41-04:00",
-      "available": true,
-      "condition": "unknown",
-      "box_papers": "unknown",
-      "box": "unknown",
-      "year": null,
-      "attributes": {
-        "case_mm": 41.0,
-        "dial": null,
-        "bracelet": "steel bracelet",
-        "complication": "gmt",
-        "aesthetic": null
-      },
-      "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
-    },
-    {
-      "id": "62dbec642990e08c",
-      "source": "Windup Watch Shop",
-      "title": "Venezianico Nereide GMT 39",
-      "brand": "Venezianico",
-      "price": 1150.0,
-      "currency": "USD",
-      "url": "https://windupwatchshop.com/products/venezianico-nereide-gmt",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/NEREIDE_GMT39_Blue-3521511S_Index01.jpg?v=1780581375",
-      "posted_at": "2026-06-05T01:27:11-04:00",
-      "available": true,
-      "condition": "unknown",
-      "box_papers": "unknown",
-      "box": "unknown",
-      "year": null,
-      "attributes": {
-        "case_mm": 39.0,
-        "dial": null,
-        "bracelet": "steel bracelet",
-        "complication": "gmt",
-        "aesthetic": null
-      },
-      "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
-    },
-    {
-      "id": "2656bd7a53d5c6c4",
-      "source": "Windup Watch Shop",
-      "title": "Spinnaker Piccard Automatic Popeye Forearm Fury Limited Edition",
-      "brand": "Spinnaker",
-      "price": 600.0,
-      "currency": "USD",
-      "url": "https://windupwatchshop.com/products/spinnaker-piccard-automatic-popeye-forearm-fury-limited-edition",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/SP-5173-11_index01.jpg?v=1780596077",
-      "posted_at": "2026-06-05T01:25:34-04:00",
-      "available": true,
-      "condition": "unknown",
-      "box_papers": "unknown",
-      "box": "unknown",
-      "year": null,
-      "attributes": {
-        "case_mm": 45.0,
-        "dial": null,
-        "bracelet": "steel bracelet",
-        "complication": null,
-        "aesthetic": null
-      },
-      "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
-    },
-    {
-      "id": "56690ebb31de3fa7",
-      "source": "Windup Watch Shop",
-      "title": "Big Crown Lou Gehrig Limited Edition",
-      "brand": "Oris",
-      "price": 2850.0,
-      "currency": "USD",
-      "url": "https://windupwatchshop.com/products/big-crown-lou-gehrig-limited-edition",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/2026_Oris_LouGehrig__LE_index01.jpg?v=1780344076",
-      "posted_at": "2026-06-02T16:07:40-04:00",
-      "available": true,
-      "condition": "unknown",
-      "box_papers": "unknown",
-      "box": "unknown",
-      "year": null,
-      "attributes": {
-        "case_mm": 40.0,
-        "dial": "silver",
-        "bracelet": "leather strap",
-        "complication": null,
-        "aesthetic": null
-      },
-      "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
-    },
-    {
-      "id": "2ff7a41b4d020e6a",
-      "source": "Windup Watch Shop",
-      "title": "Star Edition",
-      "brand": "Oris",
-      "price": 2300.0,
-      "currency": "USD",
-      "url": "https://windupwatchshop.com/products/star-edition",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/2026_05_Oris-Star-Edition_Index01.jpg?v=1779825735",
-      "posted_at": "2026-06-01T14:26:10-04:00",
-      "available": true,
-      "condition": "unknown",
-      "box_papers": "unknown",
-      "box": "unknown",
-      "year": null,
-      "attributes": {
-        "case_mm": 35.0,
-        "dial": "grey",
-        "bracelet": "leather strap",
-        "complication": null,
-        "aesthetic": null
-      },
-      "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
-    },
-    {
-      "id": "e58fe42ca6d4f4bf",
-      "source": "Windup Watch Shop",
-      "title": "Bulova Goddess of Time",
-      "brand": "Bulova",
-      "price": 396.0,
-      "currency": "USD",
-      "url": "https://windupwatchshop.com/products/bulova-goddess-of-time",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/Bulova_GOT-Sodalite_Index01.jpg?v=1779811395",
-      "posted_at": "2026-05-26T17:02:40-04:00",
-      "available": true,
-      "condition": "unknown",
-      "box_papers": "unknown",
-      "box": "unknown",
-      "year": null,
-      "attributes": {
-        "case_mm": null,
-        "dial": null,
-        "bracelet": "mesh",
-        "complication": null,
-        "aesthetic": null
-      },
-      "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
-    },
-    {
-      "id": "27eab2eed0658ecf",
-      "source": "Windup Watch Shop",
-      "title": "Worn & Wound x BOLDR Conquer 2026 Limited Edition Chronograph",
-      "brand": "Worn & Wound",
-      "price": 399.0,
-      "currency": "USD",
-      "url": "https://windupwatchshop.com/products/worn-wound-x-boldr-conquer-2026-limited-edition-chronograph",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/2026_Bolder-RTCC_index01.jpg?v=1779206549",
-      "posted_at": "2026-05-21T10:39:44-04:00",
-      "available": true,
-      "condition": "unknown",
-      "box_papers": "unknown",
-      "box": "unknown",
-      "year": 2026,
-      "attributes": {
-        "case_mm": 41.0,
-        "dial": "black",
-        "bracelet": null,
-        "complication": "chronograph",
-        "aesthetic": "racing"
-      },
-      "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
-    },
-    {
-      "id": "c3fda224a3dd4db3",
-      "source": "Windup Watch Shop",
-      "title": "Augsburg 42mm Automatic | Black Dial",
-      "brand": "Laco",
-      "price": 460.0,
-      "currency": "USD",
-      "url": "https://windupwatchshop.com/products/augsburg-42mm-automatic-black-dial",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/LACO_AUGSBURG_BLACK_42_LEAD.jpg?v=1757261605",
-      "posted_at": "2026-05-18T17:16:47-04:00",
-      "available": true,
-      "condition": "unknown",
-      "box_papers": "unknown",
-      "box": "unknown",
-      "year": null,
-      "attributes": {
-        "case_mm": 42.0,
-        "dial": "black",
-        "bracelet": null,
-        "complication": null,
-        "aesthetic": null
-      },
-      "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
-    },
-    {
-      "id": "2bedface056938fc",
-      "source": "Windup Watch Shop",
-      "title": "Coriolis Pointer Date - Skyline Silver",
-      "brand": "OraOrea",
-      "price": 3950.0,
-      "currency": "USD",
-      "url": "https://windupwatchshop.com/products/coriolis-pointer-date-skyline-silver",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/ORAOREA_SILVER_DIAL1_CROP2.jpg?v=1778875560",
-      "posted_at": "2026-05-18T16:53:16-04:00",
-      "available": true,
-      "condition": "unknown",
-      "box_papers": "unknown",
-      "box": "unknown",
-      "year": null,
-      "attributes": {
-        "case_mm": 38.5,
-        "dial": null,
-        "bracelet": "leather strap",
-        "complication": "date",
-        "aesthetic": null
-      },
-      "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
-    },
-    {
-      "id": "d4bc1dfbe5a52346",
-      "source": "Windup Watch Shop",
-      "title": "Coriolis Pointer Date - Venetus Teal",
-      "brand": "OraOrea",
-      "price": 3950.0,
-      "currency": "USD",
-      "url": "https://windupwatchshop.com/products/coriolis-pointer-date-venetus-teal",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/ORAOREA_VENETUS_DIAL1_CROP3.jpg?v=1778875351",
-      "posted_at": "2026-05-18T16:44:01-04:00",
-      "available": true,
-      "condition": "unknown",
-      "box_papers": "unknown",
-      "box": "unknown",
-      "year": null,
-      "attributes": {
-        "case_mm": 38.5,
-        "dial": null,
-        "bracelet": "leather strap",
-        "complication": "date",
-        "aesthetic": null
-      },
-      "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
-    },
-    {
-      "id": "8462da77d71f17a2",
-      "source": "Windup Watch Shop",
-      "title": "Coriolis Pointer Date - Rhodium Black",
-      "brand": "OraOrea",
-      "price": 3950.0,
-      "currency": "USD",
-      "url": "https://windupwatchshop.com/products/coriolis-pointer-date-rhodium-black",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/ORAOREA_RHODIUM_DIAL1_CROP2.jpg?v=1778875471",
-      "posted_at": "2026-05-18T16:43:34-04:00",
-      "available": true,
-      "condition": "unknown",
-      "box_papers": "unknown",
-      "box": "unknown",
-      "year": null,
-      "attributes": {
-        "case_mm": 38.5,
-        "dial": null,
-        "bracelet": "leather strap",
-        "complication": "date",
-        "aesthetic": null
-      },
-      "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
-    },
-    {
-      "id": "2793f5b84bd791fc",
-      "source": "Windup Watch Shop",
-      "title": "Edifice Automatic EFK-110 Series 38mm Watch Collection",
-      "brand": "Casio",
-      "price": 300.0,
-      "currency": "USD",
-      "url": "https://windupwatchshop.com/products/edifice-automatic-efk-110-series-38mm",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/Casio_EDIFICE_Black_index01.jpg?v=1778529737",
-      "posted_at": "2026-05-12T01:41:56-04:00",
-      "available": true,
-      "condition": "unknown",
-      "box_papers": "unknown",
-      "box": "unknown",
-      "year": null,
-      "attributes": {
-        "case_mm": 38.0,
-        "dial": null,
-        "bracelet": "steel bracelet",
-        "complication": null,
-        "aesthetic": null
-      },
-      "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
-    },
-    {
-      "id": "cc95db5bc43b5df4",
-      "source": "Windup Watch Shop",
-      "title": "Aachen Blaue Stunde 42mm | Blue Dial Watch",
-      "brand": "Laco",
-      "price": 460.0,
-      "currency": "USD",
-      "url": "https://windupwatchshop.com/products/aachen-blaue-stunde-42-nylon-bracelet-blue-dial",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/Laco_AACHEN-42_index01.jpg?v=1778534836",
-      "posted_at": "2026-05-11T17:29:28-04:00",
-      "available": true,
-      "condition": "unknown",
-      "box_papers": "unknown",
-      "box": "unknown",
-      "year": null,
-      "attributes": {
-        "case_mm": 42.0,
-        "dial": "blue",
-        "bracelet": null,
-        "complication": null,
-        "aesthetic": null
-      },
-      "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
-    },
-    {
-      "id": "4d04f6874d6cba76",
-      "source": "Windup Watch Shop",
-      "title": "Night Diver 200M Automatic Full-Lume",
-      "brand": "HGP",
-      "price": 545.0,
-      "currency": "USD",
-      "url": "https://windupwatchshop.com/products/night-diver-200m-automatic-full-lume",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/HGP-25-ND2A-001-01-RB2-BLK_index01.jpg?v=1764020716",
-      "posted_at": "2026-05-07T13:41:56-04:00",
-      "available": true,
-      "condition": "unknown",
-      "box_papers": "unknown",
-      "box": "unknown",
-      "year": null,
-      "attributes": {
-        "case_mm": 42.0,
-        "dial": null,
-        "bracelet": "beads of rice",
-        "complication": null,
-        "aesthetic": "dive"
-      },
-      "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
-    },
-    {
-      "id": "2f0f60dc162fe646",
-      "source": "Windup Watch Shop",
-      "title": "Islander JFK Automatic GMT Watch (2026)",
-      "brand": "Islander",
-      "price": 449.0,
-      "currency": "USD",
-      "url": "https://windupwatchshop.com/products/islander-jfk-automatic-gmt-2026",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/Islander_JFK-GMT_Blue_index01.jpg?v=1777411961",
-      "posted_at": "2026-04-28T17:07:21-04:00",
-      "available": true,
-      "condition": "unknown",
-      "box_papers": "unknown",
-      "box": "unknown",
-      "year": 2026,
-      "attributes": {
-        "case_mm": 42.0,
-        "dial": null,
-        "bracelet": "steel bracelet",
-        "complication": "gmt",
-        "aesthetic": null
-      },
-      "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
-    },
-    {
-      "id": "e7f4148160e82c1b",
-      "source": "Windup Watch Shop",
-      "title": "Augsburg Blaue Stunde 42mm | Blue Dial Watch",
-      "brand": "Laco",
-      "price": 460.0,
-      "currency": "USD",
-      "url": "https://windupwatchshop.com/products/augsburg-blaue-stunde-42-nylon-bracelet-blue-dial",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/Laco_AUGSBURG_42_index01.jpg?v=1776988994",
-      "posted_at": "2026-04-23T18:32:25-04:00",
-      "available": true,
-      "condition": "unknown",
-      "box_papers": "unknown",
-      "box": "unknown",
-      "year": null,
-      "attributes": {
-        "case_mm": 42.0,
-        "dial": "blue",
-        "bracelet": null,
-        "complication": null,
-        "aesthetic": null
-      },
-      "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
-    },
-    {
-      "id": "e5aadb83e62a2d0e",
-      "source": "Windup Watch Shop",
-      "title": "Augsburg Blaue Stunde 39mm | Blue Dial Watch",
-      "brand": "Laco",
-      "price": 460.0,
-      "currency": "USD",
-      "url": "https://windupwatchshop.com/products/augsburg-blaue-stunde-39-nylon-bracelet-blue-dial",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/Laco_AUGSBURG_39_index01.jpg?v=1776816210",
-      "posted_at": "2026-04-22T09:53:08-04:00",
-      "available": true,
-      "condition": "unknown",
-      "box_papers": "unknown",
-      "box": "unknown",
-      "year": null,
-      "attributes": {
-        "case_mm": 39.0,
-        "dial": "blue",
-        "bracelet": null,
-        "complication": null,
-        "aesthetic": null
-      },
-      "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
-    },
-    {
-      "id": "14996c631e489695",
-      "source": "Windup Watch Shop",
-      "title": "Aachen Blaue Stunde 39mm | Blue Dial Watch",
-      "brand": "Laco",
-      "price": 460.0,
-      "currency": "USD",
-      "url": "https://windupwatchshop.com/products/aachen-blaue-stunde-39-nylon-blue-dial",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/Laco_AACHEN-39_index01.jpg?v=1776816195",
-      "posted_at": "2026-04-21T18:14:15-04:00",
-      "available": true,
-      "condition": "unknown",
-      "box_papers": "unknown",
-      "box": "unknown",
-      "year": null,
-      "attributes": {
-        "case_mm": 39.0,
-        "dial": "blue",
-        "bracelet": null,
-        "complication": null,
-        "aesthetic": null
-      },
-      "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
-    },
-    {
-      "id": "3e686557cde3a82d",
-      "source": "Windup Watch Shop",
-      "title": "Venezianico Arsenale 37mm Watch",
-      "brand": "Venezianico",
-      "price": 985.0,
-      "currency": "USD",
-      "url": "https://windupwatchshop.com/products/venezianico-arsenale-37",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/Arsenale-37_GREEN_index01.jpg?v=1776289154",
-      "posted_at": "2026-04-16T10:39:20-04:00",
-      "available": true,
-      "condition": "unknown",
-      "box_papers": "unknown",
-      "box": "unknown",
-      "year": null,
-      "attributes": {
-        "case_mm": 37.0,
-        "dial": null,
-        "bracelet": "steel bracelet",
-        "complication": null,
-        "aesthetic": null
-      },
-      "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
-    },
-    {
-      "id": "ea094d37dfad76af",
-      "source": "Windup Watch Shop",
-      "title": "Bulova Super Seville Watch Collection",
-      "brand": "Bulova",
-      "price": 556.0,
-      "currency": "USD",
-      "url": "https://windupwatchshop.com/products/bulova-super-seville",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/Bulova_Super-Seville_green_index01.jpg?v=1776110655",
-      "posted_at": "2026-04-13T17:56:34-04:00",
-      "available": true,
-      "condition": "unknown",
-      "box_papers": "unknown",
-      "box": "unknown",
-      "year": null,
-      "attributes": {
-        "case_mm": 37.5,
-        "dial": null,
-        "bracelet": "steel bracelet",
-        "complication": null,
-        "aesthetic": null
-      },
-      "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
-    },
-    {
-      "id": "eeceb5f89ca1f179",
-      "source": "Windup Watch Shop",
-      "title": "Spinnaker Bradner Automatic Pacific Blue Watch",
-      "brand": "Spinnaker",
-      "price": 259.0,
-      "currency": "USD",
-      "url": "https://windupwatchshop.com/products/bradner-pacific-blue-sp-5062-22",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/SP-5062-22-index01-v1771261276787.jpg?v=1778738623",
-      "posted_at": "2026-04-09T18:58:46-04:00",
-      "available": true,
-      "condition": "unknown",
-      "box_papers": "unknown",
-      "box": "unknown",
-      "year": null,
-      "attributes": {
-        "case_mm": 42.0,
-        "dial": null,
-        "bracelet": null,
-        "complication": null,
-        "aesthetic": null
-      },
-      "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
-    },
-    {
-      "id": "a3b2f329d0258e3f",
-      "source": "Windup Watch Shop",
-      "title": "Bulova Marine Star \"Series B\" Automatic Watches",
-      "brand": "Bulova",
-      "price": 396.0,
-      "currency": "USD",
-      "url": "https://windupwatchshop.com/products/bulova-marine-star-series-b-automatic-watches",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/Bulova_Marine-Star_Black_index01.jpg?v=1775585055",
-      "posted_at": "2026-04-07T15:15:39-04:00",
-      "available": true,
-      "condition": "unknown",
-      "box_papers": "unknown",
-      "box": "unknown",
-      "year": null,
-      "attributes": {
-        "case_mm": 41.0,
-        "dial": "black",
-        "bracelet": "steel bracelet",
-        "complication": null,
-        "aesthetic": null
-      },
-      "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
-    },
-    {
-      "id": "c1b5ad32096703f3",
-      "source": "Windup Watch Shop",
-      "title": "Tissot Heritage Visodate Powermatic 80 Watch Collection",
-      "brand": "Tissot",
-      "price": 850.0,
-      "currency": "USD",
-      "url": "https://windupwatchshop.com/products/tissot-heritage-visodate-powermatic-80",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/Tissot_Visodate-39_Blue_index01.jpg?v=1775066684",
-      "posted_at": "2026-04-01T23:34:22-04:00",
-      "available": true,
-      "condition": "unknown",
-      "box_papers": "unknown",
-      "box": "unknown",
-      "year": null,
-      "attributes": {
-        "case_mm": 39.0,
-        "dial": "blue",
-        "bracelet": "beads of rice",
-        "complication": null,
-        "aesthetic": null
-      },
-      "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
-    },
-    {
-      "id": "1c513626eca15fb9",
-      "source": "Windup Watch Shop",
-      "title": "Fleuss 40 Automatic Sunset Amber",
-      "brand": "Spinnaker",
-      "price": 500.0,
-      "currency": "USD",
-      "url": "https://windupwatchshop.com/products/fleuss-40-automatic-sunset-amber",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/SP-5133-99_index01-v1774984645367.jpg?v=1779696403",
-      "posted_at": "2026-03-31T18:40:14-04:00",
-      "available": true,
-      "condition": "unknown",
-      "box_papers": "unknown",
-      "box": "unknown",
-      "year": null,
-      "attributes": {
-        "case_mm": 40.0,
-        "dial": null,
-        "bracelet": "steel bracelet",
-        "complication": null,
-        "aesthetic": null
-      },
-      "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
-    },
-    {
-      "id": "78c6533ce83d57b6",
-      "source": "Windup Watch Shop",
-      "title": "Bulova Military VWI Special Edition Chronograph Watch",
-      "brand": "Bulova",
-      "price": 556.0,
-      "currency": "USD",
-      "url": "https://windupwatchshop.com/products/bulova-military-vwi-special-edition-chronograph-watch",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/Bulova_VWI_SE_index01.jpg?v=1774555555",
-      "posted_at": "2026-03-26T16:50:09-04:00",
-      "available": true,
-      "condition": "unknown",
-      "box_papers": "unknown",
-      "box": "unknown",
-      "year": null,
-      "attributes": {
-        "case_mm": 42.5,
-        "dial": "green",
-        "bracelet": "leather strap",
-        "complication": "chronograph",
-        "aesthetic": "field"
-      },
-      "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
-    },
-    {
-      "id": "48578074945bd8b7",
-      "source": "Windup Watch Shop",
-      "title": "Citizen Promaster Land GMT 39mm Watch Collection",
-      "brand": "Citizen",
-      "price": 420.0,
-      "currency": "USD",
-      "url": "https://windupwatchshop.com/products/citizen-promaster-land-gmt-watch-collection",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/Citizen_Promaster-land-GMT_Blue_Index01.jpg?v=1774555528",
-      "posted_at": "2026-03-26T16:49:40-04:00",
-      "available": true,
-      "condition": "unknown",
-      "box_papers": "unknown",
-      "box": "unknown",
-      "year": null,
-      "attributes": {
-        "case_mm": 39.0,
-        "dial": "red",
-        "bracelet": "steel bracelet",
-        "complication": "gmt",
-        "aesthetic": null
-      },
-      "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
-    },
-    {
-      "id": "fd233501b7d16ca0",
-      "source": "Windup Watch Shop",
-      "title": "Islander Northport Automatic Dive Watch",
-      "brand": "Islander",
-      "price": 429.0,
-      "currency": "USD",
-      "url": "https://windupwatchshop.com/products/islander-northport-hi-beat-automatic-dive-watch",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/Northport_index01.jpg?v=1774548312",
-      "posted_at": "2026-03-26T16:48:04-04:00",
-      "available": true,
-      "condition": "unknown",
-      "box_papers": "unknown",
-      "box": "unknown",
-      "year": null,
-      "attributes": {
-        "case_mm": 40.5,
-        "dial": null,
-        "bracelet": "steel bracelet",
-        "complication": null,
-        "aesthetic": "dive"
-      },
-      "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
-    },
-    {
-      "id": "9b9b5fc48f030bb0",
-      "source": "Windup Watch Shop",
-      "title": "Islander Brookville Automatic Dress Watch",
-      "brand": "Islander",
-      "price": 379.0,
-      "currency": "USD",
-      "url": "https://windupwatchshop.com/products/islander-brookville-automatic-dress-watch",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/Brookville_Index01.jpg?v=1774375576",
-      "posted_at": "2026-03-26T16:46:19-04:00",
-      "available": true,
-      "condition": "unknown",
-      "box_papers": "unknown",
-      "box": "unknown",
-      "year": null,
-      "attributes": {
-        "case_mm": 38.0,
-        "dial": null,
-        "bracelet": "leather strap",
-        "complication": null,
-        "aesthetic": "dress"
-      },
-      "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
-    },
-    {
-      "id": "edd99c9f196dc6a3",
-      "source": "Windup Watch Shop",
-      "title": "Islander 38mm Automatic Dive Watch",
-      "brand": "Islander",
-      "price": 329.0,
-      "currency": "USD",
-      "url": "https://windupwatchshop.com/products/islander-38mm-automatic-dive-watch",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/38mm-Diver_index01.jpg?v=1774375543",
-      "posted_at": "2026-03-26T16:45:17-04:00",
-      "available": true,
-      "condition": "unknown",
-      "box_papers": "unknown",
-      "box": "unknown",
-      "year": null,
-      "attributes": {
-        "case_mm": 38.0,
-        "dial": "black",
-        "bracelet": "steel bracelet",
-        "complication": null,
-        "aesthetic": "dive"
-      },
-      "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
-    },
-    {
-      "id": "ccef5931802b2620",
-      "source": "Windup Watch Shop",
-      "title": "Ulm and Würzburg 39",
-      "brand": "Laco",
-      "price": 1560.0,
-      "currency": "USD",
-      "url": "https://windupwatchshop.com/products/ulm-and-wurzburg-39",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/Laco_ULM39_862172_Index01.jpg?v=1724809324",
-      "posted_at": "2026-03-10T14:43:12-04:00",
-      "available": true,
-      "condition": "unknown",
-      "box_papers": "unknown",
-      "box": "unknown",
-      "year": null,
-      "attributes": {
-        "case_mm": 39.0,
-        "dial": null,
-        "bracelet": "leather strap",
-        "complication": null,
-        "aesthetic": null
-      },
-      "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
-    },
-    {
-      "id": "c33eee02014b88ce",
-      "source": "Windup Watch Shop",
-      "title": "Frankfurt GMT 43mm",
-      "brand": "Laco",
-      "price": 2220.0,
-      "currency": "USD",
-      "url": "https://windupwatchshop.com/products/frankfurt-gmt",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/Laco_Frankfurt_GMT_index01.jpg?v=1773504373",
-      "posted_at": "2026-03-10T14:04:35-04:00",
-      "available": true,
-      "condition": "unknown",
-      "box_papers": "unknown",
-      "box": "unknown",
-      "year": null,
-      "attributes": {
-        "case_mm": 43.0,
-        "dial": null,
-        "bracelet": null,
-        "complication": "gmt",
-        "aesthetic": null
-      },
-      "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
-    },
-    {
-      "id": "9fea1c1bbbf5433a",
-      "source": "Windup Watch Shop",
-      "title": "Wein and Venedig 39mm",
-      "brand": "Laco",
-      "price": 1190.0,
-      "currency": "USD",
-      "url": "https://windupwatchshop.com/products/wein-and-venedig-39mm",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/Laco_Wien39_Index01.jpg?v=1734166767",
-      "posted_at": "2026-03-10T13:59:45-04:00",
-      "available": true,
-      "condition": "unknown",
-      "box_papers": "unknown",
-      "box": "unknown",
-      "year": null,
-      "attributes": {
-        "case_mm": 39.0,
-        "dial": "black",
-        "bracelet": "leather strap",
-        "complication": null,
-        "aesthetic": null
-      },
-      "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
-    },
-    {
-      "id": "b8c5d276a8414c05",
-      "source": "Windup Watch Shop",
-      "title": "Laco Hamburg Din",
-      "brand": "Laco",
-      "price": 2250.0,
-      "currency": "USD",
-      "url": "https://windupwatchshop.com/products/laco-hamburg-din",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/LACO_Hamburg_GMTDIN_index1.jpg?v=1723730462",
-      "posted_at": "2026-03-10T12:48:51-04:00",
-      "available": true,
-      "condition": "unknown",
-      "box_papers": "unknown",
-      "box": "unknown",
-      "year": null,
-      "attributes": {
-        "case_mm": 43.5,
-        "dial": null,
-        "bracelet": null,
-        "complication": null,
-        "aesthetic": null
-      },
-      "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
-    },
-    {
-      "id": "75b647f09e27a02c",
-      "source": "Windup Watch Shop",
-      "title": "Graphic Sutnar",
-      "brand": "ROBOT",
-      "price": 3700.0,
-      "currency": "USD",
-      "url": "https://windupwatchshop.com/products/graphic-sutnar-collection",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/RobotWatches_Graphic-Sutnar_Chameleon_index01.jpg?v=1755900799",
-      "posted_at": "2026-03-10T12:38:31-04:00",
-      "available": true,
-      "condition": "unknown",
-      "box_papers": "unknown",
-      "box": "unknown",
-      "year": null,
-      "attributes": {
-        "case_mm": 42.0,
-        "dial": "green",
-        "bracelet": "leather strap",
-        "complication": null,
-        "aesthetic": null
-      },
-      "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
-    },
-    {
-      "id": "6b2338d2caa097a2",
-      "source": "Windup Watch Shop",
-      "title": "Kiel Sport Chronograph",
-      "brand": "Laco",
-      "price": 2890.0,
-      "currency": "USD",
-      "url": "https://windupwatchshop.com/products/kiel-sport-chronograph",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/Laco_862180_KielSport_INDEX01.jpg?v=1724809289",
-      "posted_at": "2026-03-10T12:30:25-04:00",
-      "available": true,
-      "condition": "unknown",
-      "box_papers": "unknown",
-      "box": "unknown",
-      "year": null,
-      "attributes": {
-        "case_mm": 43.0,
-        "dial": null,
-        "bracelet": "leather strap",
-        "complication": "chronograph",
-        "aesthetic": "racing"
-      },
-      "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
-    },
-    {
-      "id": "28a698f08b611e40",
-      "source": "Windup Watch Shop",
-      "title": "Benrus Sky Chief",
-      "brand": "Benrus",
-      "price": 3950.0,
-      "currency": "USD",
-      "url": "https://windupwatchshop.com/products/sky-chief",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/Benrus_Sky-Chief_2026_Index01.jpg?v=1772467753",
-      "posted_at": "2026-03-02T13:44:36-05:00",
-      "available": true,
-      "condition": "unknown",
-      "box_papers": "unknown",
-      "box": "yes",
-      "year": null,
-      "attributes": {
-        "case_mm": 36.0,
-        "dial": null,
-        "bracelet": "leather strap",
-        "complication": null,
-        "aesthetic": null
-      },
-      "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
-    },
-    {
-      "id": "a74c65ae871a519b",
-      "source": "Windup Watch Shop",
-      "title": "Spinnaker Bradner Automatic Red Reef Watch",
-      "brand": "Spinnaker",
-      "price": 370.0,
-      "currency": "USD",
-      "url": "https://windupwatchshop.com/products/bradner-automatic-red-reef",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/Brad4.jpg?v=1779588210",
-      "posted_at": "2026-02-23T17:12:10-05:00",
-      "available": true,
-      "condition": "unknown",
-      "box_papers": "unknown",
-      "box": "unknown",
-      "year": null,
-      "attributes": {
-        "case_mm": 42.0,
-        "dial": null,
-        "bracelet": null,
-        "complication": null,
-        "aesthetic": null
-      },
-      "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
-    },
-    {
-      "id": "d72e1c8c66d7d7c6",
-      "source": "Windup Watch Shop",
-      "title": "Dennison ALD Dual Time Watches",
-      "brand": "Dennison",
-      "price": 1020.0,
-      "currency": "USD",
-      "url": "https://windupwatchshop.com/products/dennison-ald-dual-time",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/ALD-DT05-S-ELBK-R-SBKL_index01.jpg?v=1771272940",
-      "posted_at": "2026-02-17T10:32:30-05:00",
-      "available": true,
-      "condition": "unknown",
-      "box_papers": "unknown",
-      "box": "unknown",
-      "year": null,
-      "attributes": {
-        "case_mm": 37.0,
-        "dial": null,
-        "bracelet": "leather strap",
-        "complication": "gmt",
-        "aesthetic": null
-      },
-      "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
-    },
-    {
-      "id": "17e9f81317f47ca3",
-      "source": "Windup Watch Shop",
-      "title": "Spinnaker Bradner Automatic Petrol Black Watch",
-      "brand": "Spinnaker",
-      "price": 259.0,
-      "currency": "USD",
-      "url": "https://windupwatchshop.com/products/bradner-petrol-black-sp-5062-11",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/Brad2.jpg?v=1779588162",
-      "posted_at": "2026-02-16T17:44:28-05:00",
-      "available": true,
-      "condition": "unknown",
-      "box_papers": "unknown",
-      "box": "unknown",
-      "year": null,
-      "attributes": {
-        "case_mm": 42.0,
-        "dial": null,
-        "bracelet": null,
-        "complication": null,
-        "aesthetic": null
-      },
-      "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
-    },
-    {
-      "id": "b0188b75036d9395",
-      "source": "Windup Watch Shop",
-      "title": "AVI-8 Flyboy Eagle Squadron Auto Bronze 85th Limited Edition Watches",
-      "brand": "AVI-8",
-      "price": 450.0,
-      "currency": "USD",
-      "url": "https://windupwatchshop.com/products/avi-8-flyboy-eagle-squadron-automatic-bronze-85th-limited-edition-watches",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/AV-4145-01-index01.jpg?v=1770509261",
-      "posted_at": "2026-02-11T23:31:06-05:00",
-      "available": true,
-      "condition": "unknown",
-      "box_papers": "unknown",
-      "box": "unknown",
-      "year": null,
-      "attributes": {
-        "case_mm": 39.0,
-        "dial": "black",
-        "bracelet": "leather strap",
-        "complication": null,
-        "aesthetic": null
-      },
-      "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
-    },
-    {
-      "id": "23f5d90f7762af19",
-      "source": "Windup Watch Shop",
-      "title": "Augsburg 39mm Automatic | Black Dial",
-      "brand": "Laco",
-      "price": 460.0,
-      "currency": "USD",
-      "url": "https://windupwatchshop.com/products/augsburg-39mm-automatic-black-dial",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/LACO_AUGSBURN_BLACK_39_LEAD.jpg?v=1757261602",
-      "posted_at": "2026-02-10T12:46:09-05:00",
-      "available": true,
-      "condition": "unknown",
-      "box_papers": "unknown",
-      "box": "unknown",
-      "year": null,
-      "attributes": {
-        "case_mm": 39.0,
-        "dial": "black",
-        "bracelet": null,
-        "complication": null,
-        "aesthetic": null
-      },
-      "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
-    },
-    {
-      "id": "75365a2dfdd7e29e",
-      "source": "Windup Watch Shop",
-      "title": "Hamilton Khaki Field Murph Auto Watch Bundle",
-      "brand": "Hamilton",
-      "price": 1195.0,
-      "currency": "USD",
-      "url": "https://windupwatchshop.com/products/hamilton-khaki-field-murph-auto-bundle",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/Hamilton_Murph42_Bundle_index01.jpg?v=1770401233",
-      "posted_at": "2026-02-09T16:44:34-05:00",
-      "available": true,
-      "condition": "unknown",
-      "box_papers": "unknown",
-      "box": "yes",
-      "year": null,
-      "attributes": {
-        "case_mm": 42.0,
-        "dial": "black",
-        "bracelet": "steel bracelet",
-        "complication": null,
-        "aesthetic": "field"
-      },
-      "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
-    },
-    {
-      "id": "862ee0feed81e1ff",
-      "source": "Windup Watch Shop",
-      "title": "BOLDR Venture Velo Watch Collection",
-      "brand": "BOLDR Supply Co",
-      "price": 399.0,
-      "currency": "USD",
-      "url": "https://windupwatchshop.com/products/boldr-venture-velo-watch-collection",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/Boldr_Velo_Mono_index01.jpg?v=1770149632",
-      "posted_at": "2026-02-05T20:02:00-05:00",
-      "available": true,
-      "condition": "unknown",
-      "box_papers": "unknown",
-      "box": "unknown",
-      "year": null,
-      "attributes": {
-        "case_mm": 41.0,
-        "dial": "white",
-        "bracelet": "nato",
-        "complication": null,
-        "aesthetic": null
-      },
-      "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
-    },
-    {
-      "id": "1efa55ec3615933a",
-      "source": "Windup Watch Shop",
-      "title": "Cuxhaven 39 Handwinding | White Dial",
-      "brand": "Laco",
-      "price": 1560.0,
-      "currency": "USD",
-      "url": "https://windupwatchshop.com/products/bremerhaven-cuxhaven-39",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/Laco_Cuxhaven39_Index1.jpg?v=1703199387",
-      "posted_at": "2026-02-03T16:25:03-05:00",
-      "available": true,
-      "condition": "unknown",
-      "box_papers": "unknown",
-      "box": "unknown",
-      "year": null,
-      "attributes": {
-        "case_mm": 39.0,
-        "dial": "white",
-        "bracelet": null,
-        "complication": null,
-        "aesthetic": null
-      },
-      "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
-    },
-    {
-      "id": "cc13e0dfc8efa071",
-      "source": "Windup Watch Shop",
-      "title": "Dennison ALD Dual Time Watches - Capsule Collection II",
-      "brand": "Dennison",
-      "price": 1090.0,
-      "currency": "USD",
-      "url": "https://windupwatchshop.com/products/dennison-ald-dual-time-capsule-collection-ii",
-      "image": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/Index01_CAPSULE_RED_c17f4abd-c8ab-4427-9b7d-151f73b05e62.jpg?v=1770067601",
-      "posted_at": "2026-02-02T18:04:07-05:00",
-      "available": true,
-      "condition": "unknown",
-      "box_papers": "unknown",
-      "box": "unknown",
-      "year": null,
-      "attributes": {
-        "case_mm": 37.0,
-        "dial": null,
-        "bracelet": "mesh",
-        "complication": "gmt",
-        "aesthetic": null
-      },
-      "first_seen": "2026-12-24T19:08:51+00:00",
-      "is_new": true
+      "is_new": false
     }
   ],
   "notified": {}
