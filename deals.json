@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T11:57:51+00:00",
+  "generated_at": "2027-01-02T11:50:49+00:00",
   "sources": [
     {
       "name": "Analog:Shift",
@@ -14,7 +14,7 @@
     {
       "name": "Windup Watch Shop",
       "ok": true,
-      "count": 148
+      "count": 147
     },
     {
       "name": "eBay",
@@ -3837,7 +3837,7 @@
         "aesthetic": "pilot"
       },
       "first_seen": "2027-01-01T11:57:51+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "064e285f462ad4e4",
@@ -3862,7 +3862,7 @@
         "aesthetic": "dress"
       },
       "first_seen": "2027-01-01T11:57:51+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "128a31ffde5516ad",
@@ -3887,7 +3887,7 @@
         "aesthetic": null
       },
       "first_seen": "2027-01-01T11:57:51+00:00",
-      "is_new": true
+      "is_new": false
     }
   ],
   "notified": {}
